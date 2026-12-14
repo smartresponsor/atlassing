@@ -7,13 +7,15 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[3]
 SYNC_DIR = ROOT / 'var' / 'atlas'
-COMPONENTS_DIR = SYNC_DIR / 'components'
+COMPONENTS_DIR = SYNC_DIR / 'component'
 PAGES_DIR = ROOT / '.antora-src' / 'modules' / 'ROOT' / 'pages'
 QUALITY_DIR = PAGES_DIR / 'quality-atlas'
 NAV_FILE = ROOT / '.antora-src' / 'modules' / 'ROOT' / 'nav.adoc'
 HOME_FILE = PAGES_DIR / 'index.adoc'
 GENERATED_DIR = SYNC_DIR / 'generated'
 VIEW_PROFILES_FILE = SYNC_DIR / 'contract' / 'view-profiles.yaml'
+REGISTRY_FILE = SYNC_DIR / 'repository' / 'ecosystem-repositories.yaml'
+LATEST_SUMMARY_FILE = GENERATED_DIR / 'latest-assessment-summary.json'
 
 
 def ensure(path: Path) -> None:
@@ -45,32 +47,57 @@ def average(values: list[float]) -> float:
 
 
 def build_payload() -> dict:
-    components = load_components()
+    enabled = {item['component_id']: item for item in load_yaml(REGISTRY_FILE)['repositories'] if item.get('enabled')}
+    components = [item for item in load_components() if item['component'] in enabled]
+    by_id = {item['component']: item for item in components}
+    latest = json.loads(LATEST_SUMMARY_FILE.read_text(encoding='utf-8')) if LATEST_SUMMARY_FILE.is_file() else {}
+    failed = {item['component'] for item in latest.get('failures', [])}
+    succeeded = {item['component'] for item in latest.get('components', [])}
     profiles = load_profiles()
-    payload = {'profiles': [], 'components': [], 'history': {}}
+    coverage = {
+        'enabled_count': len(enabled),
+        'scored_count': len(by_id),
+        'unassessed_count': len(enabled) - len(by_id),
+        'latest_run_at': latest.get('generated_at'),
+        'components': [
+            {
+                'component': component_id,
+                'title': entry['component_title'],
+                'score_status': 'last_known' if component_id in by_id else 'unassessed',
+                'evidence_date': by_id[component_id]['snapshot'].get('date') if component_id in by_id else None,
+                'latest_run_status': 'failed' if component_id in failed else 'succeeded' if component_id in succeeded else 'not_reported',
+            }
+            for component_id, entry in sorted(enabled.items())
+        ],
+    }
+    payload = {'profiles': [], 'components': [], 'history': {}, 'coverage': coverage}
     for comp in components:
         payload['components'].append({
             'component': comp['component'],
             'title': comp['title'],
-            'snapshot': comp['snapshot'],
+            'snapshot': {key: comp['snapshot'].get(key) for key in ('date', 'label')},
             'profile_axes': comp['profile_axes'],
             'overall': float(comp['metrics']['overall']['score']),
             'strengths': comp['strengths'],
             'risks': comp['risks'],
         })
         history_files = sorted((COMPONENTS_DIR / comp['component'] / 'history').glob('*.yaml'))
-        payload['history'][comp['component']] = [load_yaml(path)['snapshot'] | {'overall': float(load_yaml(path)['metrics']['overall']['score'])} for path in history_files]
+        payload['history'][comp['component']] = [{'date': historical['snapshot'].get('date'), 'label': historical['snapshot'].get('label'), 'overall': float(historical['metrics']['overall']['score'])} for historical in map(load_yaml, history_files)]
     for profile in profiles:
         profile_payload = {'id': profile['id'], 'title': profile['title'], 'description': profile['description'], 'axes': [], 'components': []}
         axis_ids = [axis['id'] for axis in profile['axes']]
         for comp in components:
-            axes = comp['profile_axes'][profile['id']]
+            axes = comp['profile_axes'].get(profile['id'], {})
+            if not any(a in axes for a in axis_ids):
+                continue
             profile_payload['components'].append({'component': comp['component'], 'title': comp['title'], 'axes': axes, 'overall': average([float(axes[a]) for a in axis_ids if a in axes])})
         for axis in profile['axes']:
             axis_values = [float(item['axes'][axis['id']]) for item in profile_payload['components'] if axis['id'] in item['axes']]
+            if not axis_values:
+                continue
             profile_payload['axes'].append({'id': axis['id'], 'title': axis['title'], 'average': average(axis_values), 'min': round(min(axis_values), 2), 'max': round(max(axis_values), 2)})
         profile_payload['component_count'] = len(profile_payload['components'])
-        profile_payload['ecosystem_average'] = average([float(item['overall']) for item in profile_payload['components']])
+        profile_payload['ecosystem_average'] = average([float(item['overall']) for item in profile_payload['components']]) if profile_payload['components'] else None
         payload['profiles'].append(profile_payload)
     return payload
 
@@ -111,6 +138,7 @@ def build_html(payload: dict) -> str:
   <div class="qa-panel">
     <h2 style="margin-top:0;">Portfolio Atlas</h2>
     <p style="color:#5d6781;line-height:1.55;">This page reads canonical component snapshots, history, and view profiles. It is the owner-facing, profile-aware portfolio layer that sits above individual component reports.</p>
+    <p id="qa-coverage"></p><ul id="qa-unassessed"></ul>
     <div class="qa-field"><label>View profile</label><select id="qa-profile"></select></div>
     <div class="qa-field"><label>Primary component</label><select id="qa-component"></select></div>
     <div class="qa-field"><label>Compare against</label><select id="qa-compare"></select></div>
@@ -140,14 +168,19 @@ const componentSelect = document.getElementById('qa-component');
 const compareSelect = document.getElementById('qa-compare');
 function fillProfiles(){QA_PAYLOAD.profiles.forEach((profile, index)=>{const opt=document.createElement('option');opt.value=profile.id;opt.textContent=profile.title;profileSelect.appendChild(opt);if(index===0) profileSelect.value=profile.id;});}
 function currentProfile(){return QA_PAYLOAD.profiles.find(p=>p.id===profileSelect.value) || QA_PAYLOAD.profiles[0];}
+const coverage=QA_PAYLOAD.coverage;
+document.getElementById('qa-coverage').textContent=`Coverage: ${coverage.scored_count}/${coverage.enabled_count} with last-known scores. Latest run: ${coverage.latest_run_at || 'not reported'}.`;
+for(const entry of coverage.components.filter(item=>item.score_status==='unassessed'||item.latest_run_status==='failed')){
+  const item=document.createElement('li');item.textContent=`${entry.title}: ${entry.score_status==='unassessed'?'unassessed':'last-known score ('+entry.evidence_date+')'}; latest run ${entry.latest_run_status.replace('_',' ')}`;document.getElementById('qa-unassessed').appendChild(item);
+}
 function refillComponents(){const profile=currentProfile();componentSelect.innerHTML='';compareSelect.innerHTML='';const avg=document.createElement('option');avg.value='__average__';avg.textContent='Profile average';compareSelect.appendChild(avg);profile.components.slice().sort((a,b)=>b.overall-a.overall).forEach((component,index)=>{const opt=document.createElement('option');opt.value=component.component;opt.textContent=component.title;componentSelect.appendChild(opt);const cmp=document.createElement('option');cmp.value=component.component;cmp.textContent=component.title;compareSelect.appendChild(cmp);if(index===0) componentSelect.value=component.component;});compareSelect.value='__average__';}
 function selectedComponent(){return currentProfile().components.find(c=>c.component===componentSelect.value) || currentProfile().components[0];}
 function selectedCompare(){if(compareSelect.value==='__average__') return null;return currentProfile().components.find(c=>c.component===compareSelect.value) || null;}
 function drawRadar(profile, selected, compare){const axes=profile.axes;const canvas=document.getElementById('qa-radar');const ctx=canvas.getContext('2d');ctx.clearRect(0,0,canvas.width,canvas.height);const cx=canvas.width*0.42, cy=canvas.height*0.55, radius=Math.min(canvas.width,canvas.height)*0.30, min=6.5, max=9.5;const angle=(i)=>-Math.PI/2+(Math.PI*2*i/axes.length);const point=(value,i)=>{const frac=Math.max(0,Math.min(1,(value-min)/(max-min)));return {x:cx+Math.cos(angle(i))*radius*frac,y:cy+Math.sin(angle(i))*radius*frac};};for(let r=1;r<=4;r++){ctx.beginPath();axes.forEach((axis,i)=>{const x=cx+Math.cos(angle(i))*radius*(r/4);const y=cy+Math.sin(angle(i))*radius*(r/4);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);});ctx.closePath();ctx.strokeStyle='rgba(173,181,197,.5)';ctx.stroke();}axes.forEach((axis,i)=>{const x=cx+Math.cos(angle(i))*radius;const y=cy+Math.sin(angle(i))*radius;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(x,y);ctx.strokeStyle='rgba(173,181,197,.5)';ctx.stroke();ctx.fillStyle='#5d6781';ctx.font='12px sans-serif';ctx.textAlign='center';ctx.fillText(axis.title, cx+Math.cos(angle(i))*(radius+32), cy+Math.sin(angle(i))*(radius+32));});const avgShape={axes:{}};axes.forEach(axis=>avgShape.axes[axis.id]=axis.average);function poly(source, stroke, fill){ctx.beginPath();axes.forEach((axis,i)=>{const value=source.axes ? source.axes[axis.id] : source[axis.id];const p=point(value, i);if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);});ctx.closePath();ctx.fillStyle=fill;ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.fill();ctx.stroke();}poly(avgShape,'rgba(23,94,255,.85)','rgba(23,94,255,.10)');if(compare) poly(compare,'rgba(17,151,111,.95)','rgba(17,151,111,.12)');poly(selected,'rgba(17,17,17,.95)','rgba(17,17,17,.08)');}
-function render(){const profile=currentProfile();const selected=selectedComponent();const compare=selectedCompare();document.getElementById('qa-profile-title').textContent=profile.title;document.getElementById('qa-ecosystem-average').textContent=profile.ecosystem_average.toFixed(2);const strongest=profile.axes.reduce((a,b)=>a.average>b.average?a:b);const weakest=profile.axes.reduce((a,b)=>a.average<b.average?a:b);document.getElementById('qa-strong-axis').textContent=`${strongest.title} · ${strongest.average.toFixed(2)}`;document.getElementById('qa-weak-axis').textContent=`${weakest.title} · ${weakest.average.toFixed(2)}`;drawRadar(profile, selected, compare);const bars=document.getElementById('qa-axis-bars');bars.innerHTML='';profile.axes.forEach(axis=>{const row=document.createElement('div');row.className='qa-bar-row';row.innerHTML=`<div>${axis.title}</div><div class="qa-bar"><span style="width:${((axis.average-6.5)/3.0)*100}%"></span></div><div>${axis.average.toFixed(2)}</div>`;bars.appendChild(row);});const ranking=document.getElementById('qa-ranking');ranking.innerHTML='';profile.components.slice().sort((a,b)=>b.overall-a.overall).forEach((component)=>{const div=document.createElement('div');div.className='qa-item';div.innerHTML=`<div><strong>${component.title}</strong><div class="qa-meta">${Object.entries(component.axes).slice(0,3).map(([k,v])=>`${k} ${Number(v).toFixed(1)}`).join(' · ')}</div></div><div><strong>${component.overall.toFixed(2)}</strong></div>`;ranking.appendChild(div);});const snapshot=QA_PAYLOAD.components.find(c=>c.component===selected.component);document.getElementById('qa-selected-summary').innerHTML=`<p><strong>${snapshot.title}</strong> · snapshot <code>${snapshot.snapshot.date}</code> / <code>${snapshot.snapshot.label}</code></p><p>${snapshot.strengths.join('<br>')}</p><p style="color:#8a5060">${snapshot.risks.join('<br>')}</p>`;}
+function render(){const profile=currentProfile();const selected=selectedComponent();const compare=selectedCompare();if(!selected){for(const id of ['qa-ecosystem-average','qa-strong-axis','qa-weak-axis','qa-axis-bars','qa-ranking','qa-selected-summary'])document.getElementById(id).textContent='No scored evidence';return;}document.getElementById('qa-profile-title').textContent=profile.title;document.getElementById('qa-ecosystem-average').textContent=profile.ecosystem_average.toFixed(2);const strongest=profile.axes.reduce((a,b)=>a.average>b.average?a:b);const weakest=profile.axes.reduce((a,b)=>a.average<b.average?a:b);document.getElementById('qa-strong-axis').textContent=`${strongest.title} · ${strongest.average.toFixed(2)}`;document.getElementById('qa-weak-axis').textContent=`${weakest.title} · ${weakest.average.toFixed(2)}`;drawRadar(profile, selected, compare);const bars=document.getElementById('qa-axis-bars');bars.innerHTML='';profile.axes.forEach(axis=>{const row=document.createElement('div');row.className='qa-bar-row';row.innerHTML=`<div>${axis.title}</div><div class="qa-bar"><span style="width:${((axis.average-6.5)/3.0)*100}%"></span></div><div>${axis.average.toFixed(2)}</div>`;bars.appendChild(row);});const ranking=document.getElementById('qa-ranking');ranking.innerHTML='';profile.components.slice().sort((a,b)=>b.overall-a.overall).forEach((component)=>{const div=document.createElement('div');div.className='qa-item';div.innerHTML=`<div><strong>${component.title}</strong><div class="qa-meta">${Object.entries(component.axes).slice(0,3).map(([k,v])=>`${k} ${Number(v).toFixed(1)}`).join(' · ')}</div></div><div><strong>${component.overall.toFixed(2)}</strong></div>`;ranking.appendChild(div);});const snapshot=QA_PAYLOAD.components.find(c=>c.component===selected.component);document.getElementById('qa-selected-summary').innerHTML=`<p><strong>${snapshot.title}</strong> · snapshot <code>${snapshot.snapshot.date}</code> / <code>${snapshot.snapshot.label}</code></p><p>${snapshot.strengths.join('<br>')}</p><p style="color:#8a5060">${snapshot.risks.join('<br>')}</p>`;}
 fillProfiles();refillComponents();render();profileSelect.addEventListener('change',()=>{refillComponents();render();});componentSelect.addEventListener('change',render);compareSelect.addEventListener('change',render);
 </script></div>"""
-    return template.replace('__PAYLOAD__', json.dumps(payload, ensure_ascii=False))
+    return template.replace('__PAYLOAD__', json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c'))
 
 
 def write_portfolio_page(payload: dict) -> None:
