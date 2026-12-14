@@ -9,6 +9,7 @@ use Symfony\Component\Config\Loader\LoaderInterface;
 use Symfony\Component\Config\Resource\FileResource;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\HttpKernel\Kernel as BaseKernel;
+use Symfony\Component\Routing\Loader\Configurator\RoutingConfigurator;
 
 final class Kernel extends BaseKernel
 {
@@ -46,8 +47,8 @@ final class Kernel extends BaseKernel
         $loader->load($this->getProjectDir() . '/config/services.yaml');
     }
 
-    protected function configureRoutes(LoaderInterface $loader): void
+    protected function configureRoutes(RoutingConfigurator $routes): void
     {
-        $loader->load($this->getProjectDir() . '/config/routes.yaml');
+        $routes->import($this->getProjectDir() . '/config/routes.yaml');
     }
 }
