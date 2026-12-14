@@ -53,6 +53,62 @@ Inspect current Atlas state after the cycle:
 php bin/console atlas:status --component documentating
 ```
 
+## Reproduce a local installation from the lock
+
+Atlassing is a Symfony component. Prepare an isolated checkout with PHP 8.4,
+Composer 2, Git, and the PHP extensions required by the lock. Do not run this
+check in the production checkout or start an assessment. The local build does
+not depend on GitHub Actions.
+
+1. Check out the exact Atlassing revision being verified. Keep its committed
+   `composer.json` and `composer.lock` unchanged.
+2. Run the following from that checkout to list the first-party package paths
+   and revisions required by the lock, including development packages:
+
+   ```bash
+   php -r '
+   $lock = json_decode(file_get_contents("composer.lock"), true, 512, JSON_THROW_ON_ERROR);
+   foreach (array_merge($lock["packages"], $lock["packages-dev"]) as $pkg) {
+       $dist = $pkg["dist"] ?? [];
+       if (($dist["type"] ?? null) === "path") {
+           printf("%s\t%s\t%s\n", $pkg["name"], $dist["url"], $dist["reference"] ?? "");
+       }
+   }'
+   ```
+
+   For each row, prepare that exact commit from an existing authorized local
+   clone. The destination paths are relative to Atlassing and case-sensitive.
+   Use clean pinned checkouts, or export the Git tree into a fresh sibling
+   directory (example; substitute values from the lock):
+
+   ```bash
+   set -euo pipefail
+   src=/path/to/authorized/local/clone
+   ref=LOCKED_GIT_COMMIT
+   dest=../ExactCaseSiblingName
+   git -C "$src" cat-file -e "$ref^{commit}"
+   mkdir -- "$dest"                     # fails rather than overwriting a sibling
+   git -C "$src" archive "$ref" | tar -x -C "$dest"
+   test -r "$dest/composer.json"
+   ```
+
+   Stop if a locked first-party commit is unavailable. Do not fall back to a
+   moving branch, run `composer update`, store credentials in a script, or
+   change system-wide Git trust. The number of path dependencies may change
+   with the lock; use the list, not a hard-coded count.
+3. Verify the clean CLI without running assessments:
+
+   ```bash
+   composer --no-plugins --no-scripts install --no-interaction --no-progress --prefer-dist
+   APP_ENV=test php bin/console list atlas
+   ```
+
+   Composer can still download locked third-party packages from their normal
+   sources. An offline run requires a populated Composer cache; it is not
+   guaranteed by the first-party exports. This is a local path bootstrap, not a
+   hosted workflow fix. A hosted runner still needs an explicitly authorized,
+   pinned way to obtain the sibling sources before it invokes `bin/console`.
+
 ## Canon
 
 - Composer package: `atlassing/atlas`.
