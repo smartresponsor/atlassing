@@ -109,6 +109,19 @@ not depend on GitHub Actions.
    hosted workflow fix. A hosted runner still needs an explicitly authorized,
    pinned way to obtain the sibling sources before it invokes `bin/console`.
 
+## Generate the Atlas portfolio dataset
+
+With Python 3 and PyYAML installed, generate a preview from the existing
+Atlassing registry and snapshots without running assessments:
+
+```sh
+python3 tools/atlas/python-engine/generate_quality_atlas_portfolio.py --output /tmp/atlassing-portfolio.json
+```
+
+Without an explicit destination, the command writes
+`var/atlas/generated/portfolio-dataset.json`. It does not require an Antora
+checkout, modify navigation, or publish a site.
+
 ## Canon
 
 - Composer package: `atlassing/atlas`.
