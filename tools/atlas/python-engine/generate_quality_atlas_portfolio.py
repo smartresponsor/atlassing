@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 import yaml
@@ -8,10 +9,6 @@ import yaml
 ROOT = Path(__file__).resolve().parents[3]
 SYNC_DIR = ROOT / 'var' / 'atlas'
 COMPONENTS_DIR = SYNC_DIR / 'component'
-PAGES_DIR = ROOT / '.antora-src' / 'modules' / 'ROOT' / 'pages'
-QUALITY_DIR = PAGES_DIR / 'quality-atlas'
-NAV_FILE = ROOT / '.antora-src' / 'modules' / 'ROOT' / 'nav.adoc'
-HOME_FILE = PAGES_DIR / 'index.adoc'
 GENERATED_DIR = SYNC_DIR / 'generated'
 VIEW_PROFILES_FILE = SYNC_DIR / 'contract' / 'view-profiles.yaml'
 REGISTRY_FILE = SYNC_DIR / 'repository' / 'ecosystem-repositories.yaml'
@@ -223,45 +220,12 @@ fillProfiles();refillComponents();render();profileSelect.addEventListener('chang
     return template.replace('__PAYLOAD__', json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c'))
 
 
-def write_portfolio_page(payload: dict) -> None:
-    write(QUALITY_DIR / 'portfolio.adoc', f'''= Quality Atlas Portfolio
-:description: Portfolio-level Smartresponsor Quality Atlas built from canonical component snapshot contracts.
-
-This page is generated from canonical snapshot contracts stored under `var/atlas/component/*`.
-
-* xref:quality-atlas/index.adoc[Back to Quality Atlas]
-* xref:quality-atlas/explorer.adoc[Open Pre-RC Explorer]
-
-++++
-{build_html(payload)}
-++++
-''')
-
-
-def patch_nav() -> None:
-    text = NAV_FILE.read_text(encoding='utf-8')
-    anchor = '* xref:quality-atlas/index.adoc[Quality Atlas]\n'
-    child = '** xref:quality-atlas/portfolio.adoc[Portfolio]\n'
-    if child not in text and anchor in text:
-        text = text.replace(anchor, anchor + child)
-        write(NAV_FILE, text)
-
-
-def patch_home() -> None:
-    text = HOME_FILE.read_text(encoding='utf-8')
-    bullet = '* xref:quality-atlas/portfolio.adoc[Portfolio] — profile-aware portfolio view, history-backed snapshots, and owner-facing radar overlays.\n'
-    if bullet not in text and '== Pre-RC Quality Atlas\n' in text:
-        text = text.replace('== Pre-RC Quality Atlas\n\n', '== Pre-RC Quality Atlas\n\n' + bullet + '\n')
-        write(HOME_FILE, text)
-
-
 def main() -> None:
-    payload = build_payload()
-    GENERATED_DIR.mkdir(parents=True, exist_ok=True)
-    (GENERATED_DIR / 'portfolio-dataset.json').write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding='utf-8')
-    write_portfolio_page(payload)
-    patch_nav()
-    patch_home()
+    parser = argparse.ArgumentParser(description='Generate the native Atlassing portfolio dataset.')
+    parser.add_argument('--output', type=Path, default=GENERATED_DIR / 'portfolio-dataset.json',
+                        help='Destination JSON path (default: var/atlas/generated/portfolio-dataset.json).')
+    output = parser.parse_args().output
+    write(output, json.dumps(build_payload(), indent=2, ensure_ascii=False))
 
 
 if __name__ == '__main__':
