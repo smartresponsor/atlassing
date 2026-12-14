@@ -8,50 +8,50 @@
         {
           "id": "product",
           "title": "Product & Market",
-          "average": 8.44,
-          "min": 7.6,
+          "average": 8.27,
+          "min": 6.8,
           "max": 9.0
         },
         {
           "id": "architecture",
           "title": "Architecture Stability",
-          "average": 8.38,
-          "min": 7.8,
-          "max": 8.9
+          "average": 8.13,
+          "min": 6.4,
+          "max": 9.1
         },
         {
           "id": "delivery",
           "title": "Delivery Readiness",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "reliability",
           "title": "Reliability",
-          "average": 8.37,
-          "min": 7.3,
+          "average": 7.94,
+          "min": 4.9,
           "max": 8.95
         },
         {
           "id": "governance",
           "title": "Security & Governance",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "clarity",
           "title": "Operational Clarity",
-          "average": 8.34,
+          "average": 8.18,
           "min": 7.3,
           "max": 8.95
         },
         {
           "id": "overall",
           "title": "Overall RC",
-          "average": 8.44,
-          "min": 7.4,
+          "average": 8.06,
+          "min": 5.9,
           "max": 9.0
         }
       ],
@@ -60,57 +60,71 @@
           "component": "accessing",
           "title": "Accessing",
           "axes": {
-            "product": 8.8,
-            "architecture": 8.5,
-            "delivery": 8.9,
-            "reliability": 8.25,
-            "governance": 8.9,
-            "clarity": 8.55,
-            "overall": 8.5
+            "product": 8.9,
+            "architecture": 9.0,
+            "delivery": 8.5,
+            "reliability": 8.65,
+            "governance": 8.5,
+            "clarity": 8.65,
+            "overall": 8.6
           },
-          "overall": 8.63
+          "overall": 8.69
         },
         {
           "component": "addressing",
           "title": "Addressing",
           "axes": {
             "product": 8.1,
-            "architecture": 8.9,
-            "delivery": 8.8,
-            "reliability": 8.55,
-            "governance": 8.8,
+            "architecture": 9.1,
+            "delivery": 8.7,
+            "reliability": 8.5,
+            "governance": 8.7,
             "clarity": 8.0,
             "overall": 8.5
           },
-          "overall": 8.52
+          "overall": 8.51
         },
         {
           "component": "analysing",
           "title": "Analysing",
           "axes": {
-            "product": 7.9,
-            "architecture": 8.1,
-            "delivery": 8.4,
+            "product": 8.0,
+            "architecture": 8.2,
+            "delivery": 8.0,
             "reliability": 7.85,
-            "governance": 8.4,
-            "clarity": 7.85,
-            "overall": 8.0
+            "governance": 8.0,
+            "clarity": 7.95,
+            "overall": 7.9
           },
-          "overall": 8.07
+          "overall": 7.99
+        },
+        {
+          "component": "anchoring",
+          "title": "Anchoring",
+          "axes": {
+            "product": 8.3,
+            "architecture": 8.0,
+            "delivery": 8.5,
+            "reliability": 7.95,
+            "governance": 8.5,
+            "clarity": 8.1,
+            "overall": 7.9
+          },
+          "overall": 8.18
         },
         {
           "component": "applicating",
           "title": "Applicating",
           "axes": {
             "product": 8.4,
-            "architecture": 8.3,
-            "delivery": 8.5,
-            "reliability": 8.35,
-            "governance": 8.5,
+            "architecture": 8.6,
+            "delivery": 8.6,
+            "reliability": 8.6,
+            "governance": 8.6,
             "clarity": 8.2,
-            "overall": 8.4
+            "overall": 8.6
           },
-          "overall": 8.38
+          "overall": 8.51
         },
         {
           "component": "attaching",
@@ -127,50 +141,204 @@
           "overall": 7.36
         },
         {
+          "component": "automating",
+          "title": "Automating",
+          "axes": {
+            "product": 8.0,
+            "architecture": 6.8,
+            "delivery": 5.5,
+            "reliability": 6.0,
+            "governance": 5.5,
+            "clarity": 8.0,
+            "overall": 6.3
+          },
+          "overall": 6.59
+        },
+        {
           "component": "billing",
           "title": "Billing",
           "axes": {
             "product": 8.8,
-            "architecture": 8.6,
-            "delivery": 9.1,
-            "reliability": 8.75,
-            "governance": 9.1,
+            "architecture": 8.9,
+            "delivery": 8.6,
+            "reliability": 8.3,
+            "governance": 8.6,
             "clarity": 8.75,
-            "overall": 8.8
+            "overall": 8.5
           },
-          "overall": 8.84
+          "overall": 8.64
+        },
+        {
+          "component": "boundarying",
+          "title": "Boundarying",
+          "axes": {
+            "product": 7.8,
+            "architecture": 7.5,
+            "delivery": 6.4,
+            "reliability": 7.1,
+            "governance": 6.4,
+            "clarity": 7.9,
+            "overall": 7.2
+          },
+          "overall": 7.19
+        },
+        {
+          "component": "canonization",
+          "title": "Canonization",
+          "axes": {
+            "product": 8.4,
+            "architecture": 8.7,
+            "delivery": 8.5,
+            "reliability": 7.7,
+            "governance": 8.5,
+            "clarity": 8.2,
+            "overall": 8.2
+          },
+          "overall": 8.31
         },
         {
           "component": "cataloging",
           "title": "Cataloging",
           "axes": {
             "product": 8.4,
-            "architecture": 8.2,
-            "delivery": 8.7,
-            "reliability": 8.55,
-            "governance": 8.7,
+            "architecture": 8.0,
+            "delivery": 8.5,
+            "reliability": 8.35,
+            "governance": 8.5,
             "clarity": 8.3,
-            "overall": 8.4
+            "overall": 8.2
           },
-          "overall": 8.46
+          "overall": 8.32
+        },
+        {
+          "component": "codexing",
+          "title": "Codexing",
+          "axes": {
+            "product": 6.8,
+            "architecture": 6.4,
+            "delivery": 6.3,
+            "reliability": 4.9,
+            "governance": 6.3,
+            "clarity": 7.4,
+            "overall": 5.9
+          },
+          "overall": 6.29
+        },
+        {
+          "component": "commanding",
+          "title": "Commanding",
+          "axes": {
+            "product": 7.8,
+            "architecture": 6.6,
+            "delivery": 6.5,
+            "reliability": 6.0,
+            "governance": 6.5,
+            "clarity": 7.4,
+            "overall": 6.6
+          },
+          "overall": 6.77
+        },
+        {
+          "component": "complying",
+          "title": "Complying",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "consuming",
+          "title": "Consuming",
+          "axes": {
+            "product": 8.4,
+            "architecture": 6.8,
+            "delivery": 6.1,
+            "reliability": 5.1,
+            "governance": 6.1,
+            "clarity": 8.2,
+            "overall": 6.2
+          },
+          "overall": 6.7
+        },
+        {
+          "component": "containerizing",
+          "title": "Containerizing",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "discovering",
           "title": "Discovering",
           "axes": {
-            "product": 8.0,
-            "architecture": 7.8,
-            "delivery": 7.4,
-            "reliability": 7.3,
-            "governance": 7.4,
-            "clarity": 8.0,
-            "overall": 7.7
+            "product": 8.5,
+            "architecture": 7.6,
+            "delivery": 8.0,
+            "reliability": 8.1,
+            "governance": 8.0,
+            "clarity": 8.45,
+            "overall": 8.0
           },
-          "overall": 7.66
+          "overall": 8.09
         },
         {
           "component": "documentating",
           "title": "Documentating",
+          "axes": {
+            "product": 8.7,
+            "architecture": 8.6,
+            "delivery": 8.8,
+            "reliability": 8.25,
+            "governance": 8.8,
+            "clarity": 8.05,
+            "overall": 8.4
+          },
+          "overall": 8.51
+        },
+        {
+          "component": "evaluating",
+          "title": "Evaluating",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "facting",
+          "title": "Facting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "gating",
+          "title": "Gating",
           "axes": {
             "product": 8.0,
             "architecture": 8.0,
@@ -195,6 +363,20 @@
             "overall": 8.4
           },
           "overall": 8.29
+        },
+        {
+          "component": "interfacing",
+          "title": "Interfacing",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "locating",
@@ -223,6 +405,48 @@
             "overall": 8.6
           },
           "overall": 8.66
+        },
+        {
+          "component": "mobiling",
+          "title": "Mobiling",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "objecting",
+          "title": "Objecting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "observabiliting",
+          "title": "Observabiliting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "delivery": 8.0,
+            "reliability": 8.0,
+            "governance": 8.0,
+            "clarity": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "ordering",
@@ -265,6 +489,20 @@
             "overall": 8.1
           },
           "overall": 8.07
+        },
+        {
+          "component": "retailing",
+          "title": "Retailing",
+          "axes": {
+            "product": 8.2,
+            "architecture": 8.8,
+            "delivery": 7.7,
+            "reliability": 8.35,
+            "governance": 7.7,
+            "clarity": 7.9,
+            "overall": 8.3
+          },
+          "overall": 8.14
         },
         {
           "component": "rolling",
@@ -351,8 +589,8 @@
           "overall": 8.75
         }
       ],
-      "component_count": 21,
-      "ecosystem_average": 8.45
+      "component_count": 38,
+      "ecosystem_average": 8.11
     },
     {
       "id": "engineering",
@@ -362,71 +600,71 @@
         {
           "id": "product",
           "title": "Product",
-          "average": 8.44,
-          "min": 7.6,
+          "average": 8.27,
+          "min": 6.8,
           "max": 9.0
         },
         {
           "id": "architecture",
           "title": "Architecture",
-          "average": 8.38,
-          "min": 7.8,
-          "max": 8.9
+          "average": 8.13,
+          "min": 6.4,
+          "max": 9.1
         },
         {
           "id": "data",
           "title": "Data",
-          "average": 8.34,
-          "min": 7.65,
+          "average": 8.04,
+          "min": 6.0,
           "max": 8.85
         },
         {
           "id": "api",
           "title": "API & Contracts",
-          "average": 8.3,
-          "min": 7.55,
+          "average": 8.11,
+          "min": 6.8,
           "max": 8.85
         },
         {
           "id": "runtime",
           "title": "Runtime",
-          "average": 8.3,
-          "min": 7.2,
+          "average": 7.96,
+          "min": 5.2,
           "max": 8.9
         },
         {
           "id": "reliability",
           "title": "Reliability",
-          "average": 8.45,
-          "min": 7.0,
+          "average": 8.03,
+          "min": 5.35,
           "max": 9.0
         },
         {
           "id": "security",
           "title": "Security",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "delivery",
           "title": "Delivery",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "quality",
           "title": "Quality",
-          "average": 8.43,
-          "min": 6.9,
+          "average": 7.93,
+          "min": 3.8,
           "max": 9.2
         },
         {
           "id": "overall",
           "title": "Overall RC",
-          "average": 8.44,
-          "min": 7.4,
+          "average": 8.06,
+          "min": 5.9,
           "max": 9.0
         }
       ],
@@ -435,69 +673,86 @@
           "component": "accessing",
           "title": "Accessing",
           "axes": {
-            "product": 8.8,
-            "architecture": 8.5,
-            "data": 8.45,
-            "api": 8.4,
-            "runtime": 8.4,
-            "reliability": 8.65,
-            "security": 8.9,
-            "delivery": 8.9,
-            "quality": 8.1,
-            "overall": 8.5
+            "product": 8.9,
+            "architecture": 9.0,
+            "data": 8.85,
+            "api": 8.7,
+            "runtime": 8.7,
+            "reliability": 8.6,
+            "security": 8.5,
+            "delivery": 8.5,
+            "quality": 8.6,
+            "overall": 8.6
           },
-          "overall": 8.56
+          "overall": 8.7
         },
         {
           "component": "addressing",
           "title": "Addressing",
           "axes": {
             "product": 8.1,
-            "architecture": 8.9,
-            "data": 8.45,
-            "api": 8.4,
-            "runtime": 8.0,
-            "reliability": 8.4,
-            "security": 8.8,
-            "delivery": 8.8,
-            "quality": 9.1,
+            "architecture": 9.1,
+            "data": 8.7,
+            "api": 8.5,
+            "runtime": 8.3,
+            "reliability": 8.5,
+            "security": 8.7,
+            "delivery": 8.7,
+            "quality": 8.7,
             "overall": 8.5
           },
-          "overall": 8.54
+          "overall": 8.58
         },
         {
           "component": "analysing",
           "title": "Analysing",
           "axes": {
-            "product": 7.9,
-            "architecture": 8.1,
-            "data": 7.95,
-            "api": 7.95,
+            "product": 8.0,
+            "architecture": 8.2,
+            "data": 8.0,
+            "api": 8.05,
             "runtime": 7.8,
-            "reliability": 8.1,
-            "security": 8.4,
-            "delivery": 8.4,
+            "reliability": 7.9,
+            "security": 8.0,
+            "delivery": 8.0,
             "quality": 7.9,
-            "overall": 8.0
+            "overall": 7.9
           },
-          "overall": 8.05
+          "overall": 7.97
+        },
+        {
+          "component": "anchoring",
+          "title": "Anchoring",
+          "axes": {
+            "product": 8.3,
+            "architecture": 8.0,
+            "data": 8.05,
+            "api": 7.95,
+            "runtime": 8.1,
+            "reliability": 8.3,
+            "security": 8.5,
+            "delivery": 8.5,
+            "quality": 7.8,
+            "overall": 7.9
+          },
+          "overall": 8.14
         },
         {
           "component": "applicating",
           "title": "Applicating",
           "axes": {
             "product": 8.4,
-            "architecture": 8.3,
-            "data": 8.15,
-            "api": 8.15,
-            "runtime": 8.0,
-            "reliability": 8.25,
-            "security": 8.5,
-            "delivery": 8.5,
-            "quality": 8.7,
-            "overall": 8.4
+            "architecture": 8.6,
+            "data": 8.4,
+            "api": 8.3,
+            "runtime": 8.2,
+            "reliability": 8.4,
+            "security": 8.6,
+            "delivery": 8.6,
+            "quality": 9.0,
+            "overall": 8.6
           },
-          "overall": 8.33
+          "overall": 8.51
         },
         {
           "component": "attaching",
@@ -517,59 +772,246 @@
           "overall": 7.4
         },
         {
+          "component": "automating",
+          "title": "Automating",
+          "axes": {
+            "product": 8.0,
+            "architecture": 6.8,
+            "data": 6.0,
+            "api": 7.4,
+            "runtime": 5.2,
+            "reliability": 5.35,
+            "security": 5.5,
+            "delivery": 5.5,
+            "quality": 6.8,
+            "overall": 6.3
+          },
+          "overall": 6.29
+        },
+        {
           "component": "billing",
           "title": "Billing",
           "axes": {
             "product": 8.8,
-            "architecture": 8.6,
+            "architecture": 8.9,
             "data": 8.55,
-            "api": 8.65,
-            "runtime": 8.5,
-            "reliability": 8.8,
-            "security": 9.1,
-            "delivery": 9.1,
-            "quality": 9.0,
-            "overall": 8.8
+            "api": 8.8,
+            "runtime": 8.2,
+            "reliability": 8.4,
+            "security": 8.6,
+            "delivery": 8.6,
+            "quality": 8.4,
+            "overall": 8.5
           },
-          "overall": 8.79
+          "overall": 8.57
+        },
+        {
+          "component": "boundarying",
+          "title": "Boundarying",
+          "axes": {
+            "product": 7.8,
+            "architecture": 7.5,
+            "data": 7.75,
+            "api": 7.75,
+            "runtime": 8.0,
+            "reliability": 7.2,
+            "security": 6.4,
+            "delivery": 6.4,
+            "quality": 6.2,
+            "overall": 7.2
+          },
+          "overall": 7.22
+        },
+        {
+          "component": "canonization",
+          "title": "Canonization",
+          "axes": {
+            "product": 8.4,
+            "architecture": 8.7,
+            "data": 8.35,
+            "api": 8.35,
+            "runtime": 8.0,
+            "reliability": 8.25,
+            "security": 8.5,
+            "delivery": 8.5,
+            "quality": 7.4,
+            "overall": 8.2
+          },
+          "overall": 8.27
         },
         {
           "component": "cataloging",
           "title": "Cataloging",
           "axes": {
             "product": 8.4,
-            "architecture": 8.2,
-            "data": 8.25,
-            "api": 8.2,
+            "architecture": 8.0,
+            "data": 8.15,
+            "api": 8.1,
             "runtime": 8.3,
-            "reliability": 8.5,
-            "security": 8.7,
-            "delivery": 8.7,
-            "quality": 8.8,
-            "overall": 8.4
+            "reliability": 8.4,
+            "security": 8.5,
+            "delivery": 8.5,
+            "quality": 8.4,
+            "overall": 8.2
           },
-          "overall": 8.45
+          "overall": 8.29
+        },
+        {
+          "component": "codexing",
+          "title": "Codexing",
+          "axes": {
+            "product": 6.8,
+            "architecture": 6.4,
+            "data": 6.2,
+            "api": 7.2,
+            "runtime": 6.0,
+            "reliability": 6.15,
+            "security": 6.3,
+            "delivery": 6.3,
+            "quality": 3.8,
+            "overall": 5.9
+          },
+          "overall": 6.1
+        },
+        {
+          "component": "commanding",
+          "title": "Commanding",
+          "axes": {
+            "product": 7.8,
+            "architecture": 6.6,
+            "data": 6.4,
+            "api": 6.8,
+            "runtime": 6.2,
+            "reliability": 6.35,
+            "security": 6.5,
+            "delivery": 6.5,
+            "quality": 5.8,
+            "overall": 6.6
+          },
+          "overall": 6.55
+        },
+        {
+          "component": "complying",
+          "title": "Complying",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "consuming",
+          "title": "Consuming",
+          "axes": {
+            "product": 8.4,
+            "architecture": 6.8,
+            "data": 6.2,
+            "api": 7.4,
+            "runtime": 5.6,
+            "reliability": 5.85,
+            "security": 6.1,
+            "delivery": 6.1,
+            "quality": 4.6,
+            "overall": 6.2
+          },
+          "overall": 6.33
+        },
+        {
+          "component": "containerizing",
+          "title": "Containerizing",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "discovering",
           "title": "Discovering",
           "axes": {
-            "product": 8.0,
-            "architecture": 7.8,
-            "data": 7.75,
-            "api": 7.9,
-            "runtime": 7.7,
-            "reliability": 7.55,
-            "security": 7.4,
-            "delivery": 7.4,
-            "quality": 6.9,
-            "overall": 7.7
+            "product": 8.5,
+            "architecture": 7.6,
+            "data": 7.85,
+            "api": 8.0,
+            "runtime": 8.1,
+            "reliability": 8.05,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.1,
+            "overall": 8.0
           },
-          "overall": 7.61
+          "overall": 8.02
         },
         {
           "component": "documentating",
           "title": "Documentating",
+          "axes": {
+            "product": 8.7,
+            "architecture": 8.6,
+            "data": 8.35,
+            "api": 8.0,
+            "runtime": 8.1,
+            "reliability": 8.45,
+            "security": 8.8,
+            "delivery": 8.8,
+            "quality": 8.4,
+            "overall": 8.4
+          },
+          "overall": 8.46
+        },
+        {
+          "component": "evaluating",
+          "title": "Evaluating",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "facting",
+          "title": "Facting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "gating",
+          "title": "Gating",
           "axes": {
             "product": 8.0,
             "architecture": 8.0,
@@ -600,6 +1042,23 @@
             "overall": 8.4
           },
           "overall": 8.25
+        },
+        {
+          "component": "interfacing",
+          "title": "Interfacing",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "locating",
@@ -634,6 +1093,57 @@
             "overall": 8.6
           },
           "overall": 8.66
+        },
+        {
+          "component": "mobiling",
+          "title": "Mobiling",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "objecting",
+          "title": "Objecting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "observabiliting",
+          "title": "Observabiliting",
+          "axes": {
+            "product": 8.0,
+            "architecture": 8.0,
+            "data": 8.0,
+            "api": 8.0,
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "security": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "ordering",
@@ -685,6 +1195,23 @@
             "overall": 8.1
           },
           "overall": 8.07
+        },
+        {
+          "component": "retailing",
+          "title": "Retailing",
+          "axes": {
+            "product": 8.2,
+            "architecture": 8.8,
+            "data": 8.3,
+            "api": 8.2,
+            "runtime": 7.8,
+            "reliability": 7.75,
+            "security": 7.7,
+            "delivery": 7.7,
+            "quality": 8.9,
+            "overall": 8.3
+          },
+          "overall": 8.17
         },
         {
           "component": "rolling",
@@ -789,8 +1316,8 @@
           "overall": 8.73
         }
       ],
-      "component_count": 21,
-      "ecosystem_average": 8.42
+      "component_count": 38,
+      "ecosystem_average": 8.07
     },
     {
       "id": "operations",
@@ -800,57 +1327,57 @@
         {
           "id": "runtime",
           "title": "Runtime Ops",
-          "average": 8.3,
-          "min": 7.2,
+          "average": 7.96,
+          "min": 5.2,
           "max": 8.9
         },
         {
           "id": "reliability",
           "title": "Reliability",
-          "average": 8.37,
-          "min": 7.3,
+          "average": 7.94,
+          "min": 4.9,
           "max": 8.95
         },
         {
           "id": "observability",
           "title": "Observability",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "security",
           "title": "Security",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "traffic",
           "title": "Traffic Strategy",
-          "average": 8.45,
-          "min": 7.0,
+          "average": 8.03,
+          "min": 5.35,
           "max": 9.0
         },
         {
           "id": "delivery",
           "title": "Delivery Automation",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "recovery",
           "title": "Recovery",
-          "average": 8.51,
-          "min": 7.15,
+          "average": 8.01,
+          "min": 5.05,
           "max": 9.15
         },
         {
           "id": "overall",
           "title": "Overall RC",
-          "average": 8.44,
-          "min": 7.4,
+          "average": 8.06,
+          "min": 5.9,
           "max": 9.0
         }
       ],
@@ -859,31 +1386,31 @@
           "component": "accessing",
           "title": "Accessing",
           "axes": {
-            "runtime": 8.4,
-            "reliability": 8.25,
-            "observability": 8.9,
-            "security": 8.9,
-            "traffic": 8.65,
-            "delivery": 8.9,
-            "recovery": 8.5,
-            "overall": 8.5
+            "runtime": 8.7,
+            "reliability": 8.65,
+            "observability": 8.5,
+            "security": 8.5,
+            "traffic": 8.6,
+            "delivery": 8.5,
+            "recovery": 8.55,
+            "overall": 8.6
           },
-          "overall": 8.62
+          "overall": 8.57
         },
         {
           "component": "addressing",
           "title": "Addressing",
           "axes": {
-            "runtime": 8.0,
-            "reliability": 8.55,
-            "observability": 8.8,
-            "security": 8.8,
-            "traffic": 8.4,
-            "delivery": 8.8,
-            "recovery": 8.95,
+            "runtime": 8.3,
+            "reliability": 8.5,
+            "observability": 8.7,
+            "security": 8.7,
+            "traffic": 8.5,
+            "delivery": 8.7,
+            "recovery": 8.7,
             "overall": 8.5
           },
-          "overall": 8.6
+          "overall": 8.57
         },
         {
           "component": "analysing",
@@ -891,29 +1418,44 @@
           "axes": {
             "runtime": 7.8,
             "reliability": 7.85,
-            "observability": 8.4,
-            "security": 8.4,
-            "traffic": 8.1,
-            "delivery": 8.4,
-            "recovery": 8.15,
-            "overall": 8.0
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 7.9,
+            "delivery": 8.0,
+            "recovery": 7.95,
+            "overall": 7.9
           },
-          "overall": 8.14
+          "overall": 7.92
+        },
+        {
+          "component": "anchoring",
+          "title": "Anchoring",
+          "axes": {
+            "runtime": 8.1,
+            "reliability": 7.95,
+            "observability": 8.5,
+            "security": 8.5,
+            "traffic": 8.3,
+            "delivery": 8.5,
+            "recovery": 8.15,
+            "overall": 7.9
+          },
+          "overall": 8.24
         },
         {
           "component": "applicating",
           "title": "Applicating",
           "axes": {
-            "runtime": 8.0,
-            "reliability": 8.35,
-            "observability": 8.5,
-            "security": 8.5,
-            "traffic": 8.25,
-            "delivery": 8.5,
-            "recovery": 8.6,
-            "overall": 8.4
+            "runtime": 8.2,
+            "reliability": 8.6,
+            "observability": 8.6,
+            "security": 8.6,
+            "traffic": 8.4,
+            "delivery": 8.6,
+            "recovery": 8.8,
+            "overall": 8.6
           },
-          "overall": 8.39
+          "overall": 8.55
         },
         {
           "component": "attaching",
@@ -931,53 +1473,218 @@
           "overall": 7.11
         },
         {
+          "component": "automating",
+          "title": "Automating",
+          "axes": {
+            "runtime": 5.2,
+            "reliability": 6.0,
+            "observability": 5.5,
+            "security": 5.5,
+            "traffic": 5.35,
+            "delivery": 5.5,
+            "recovery": 6.15,
+            "overall": 6.3
+          },
+          "overall": 5.69
+        },
+        {
           "component": "billing",
           "title": "Billing",
           "axes": {
-            "runtime": 8.5,
-            "reliability": 8.75,
-            "observability": 9.1,
-            "security": 9.1,
-            "traffic": 8.8,
-            "delivery": 9.1,
-            "recovery": 9.05,
-            "overall": 8.8
+            "runtime": 8.2,
+            "reliability": 8.3,
+            "observability": 8.6,
+            "security": 8.6,
+            "traffic": 8.4,
+            "delivery": 8.6,
+            "recovery": 8.5,
+            "overall": 8.5
           },
-          "overall": 8.9
+          "overall": 8.46
+        },
+        {
+          "component": "boundarying",
+          "title": "Boundarying",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 7.1,
+            "observability": 6.4,
+            "security": 6.4,
+            "traffic": 7.2,
+            "delivery": 6.4,
+            "recovery": 6.3,
+            "overall": 7.2
+          },
+          "overall": 6.88
+        },
+        {
+          "component": "canonization",
+          "title": "Canonization",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 7.7,
+            "observability": 8.5,
+            "security": 8.5,
+            "traffic": 8.25,
+            "delivery": 8.5,
+            "recovery": 7.95,
+            "overall": 8.2
+          },
+          "overall": 8.2
         },
         {
           "component": "cataloging",
           "title": "Cataloging",
           "axes": {
             "runtime": 8.3,
-            "reliability": 8.55,
-            "observability": 8.7,
-            "security": 8.7,
-            "traffic": 8.5,
-            "delivery": 8.7,
-            "recovery": 8.75,
-            "overall": 8.4
+            "reliability": 8.35,
+            "observability": 8.5,
+            "security": 8.5,
+            "traffic": 8.4,
+            "delivery": 8.5,
+            "recovery": 8.45,
+            "overall": 8.2
           },
-          "overall": 8.57
+          "overall": 8.4
+        },
+        {
+          "component": "codexing",
+          "title": "Codexing",
+          "axes": {
+            "runtime": 6.0,
+            "reliability": 4.9,
+            "observability": 6.3,
+            "security": 6.3,
+            "traffic": 6.15,
+            "delivery": 6.3,
+            "recovery": 5.05,
+            "overall": 5.9
+          },
+          "overall": 5.86
+        },
+        {
+          "component": "commanding",
+          "title": "Commanding",
+          "axes": {
+            "runtime": 6.2,
+            "reliability": 6.0,
+            "observability": 6.5,
+            "security": 6.5,
+            "traffic": 6.35,
+            "delivery": 6.5,
+            "recovery": 6.15,
+            "overall": 6.6
+          },
+          "overall": 6.35
+        },
+        {
+          "component": "complying",
+          "title": "Complying",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "consuming",
+          "title": "Consuming",
+          "axes": {
+            "runtime": 5.6,
+            "reliability": 5.1,
+            "observability": 6.1,
+            "security": 6.1,
+            "traffic": 5.85,
+            "delivery": 6.1,
+            "recovery": 5.35,
+            "overall": 6.2
+          },
+          "overall": 5.8
+        },
+        {
+          "component": "containerizing",
+          "title": "Containerizing",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "discovering",
           "title": "Discovering",
           "axes": {
-            "runtime": 7.7,
-            "reliability": 7.3,
-            "observability": 7.4,
-            "security": 7.4,
-            "traffic": 7.55,
-            "delivery": 7.4,
-            "recovery": 7.15,
-            "overall": 7.7
+            "runtime": 8.1,
+            "reliability": 8.1,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.05,
+            "delivery": 8.0,
+            "recovery": 8.05,
+            "overall": 8.0
           },
-          "overall": 7.45
+          "overall": 8.04
         },
         {
           "component": "documentating",
           "title": "Documentating",
+          "axes": {
+            "runtime": 8.1,
+            "reliability": 8.25,
+            "observability": 8.8,
+            "security": 8.8,
+            "traffic": 8.45,
+            "delivery": 8.8,
+            "recovery": 8.6,
+            "overall": 8.4
+          },
+          "overall": 8.53
+        },
+        {
+          "component": "evaluating",
+          "title": "Evaluating",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "facting",
+          "title": "Facting",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "gating",
+          "title": "Gating",
           "axes": {
             "runtime": 8.0,
             "reliability": 8.0,
@@ -1004,6 +1711,21 @@
             "overall": 8.4
           },
           "overall": 8.18
+        },
+        {
+          "component": "interfacing",
+          "title": "Interfacing",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "locating",
@@ -1034,6 +1756,51 @@
             "overall": 8.6
           },
           "overall": 8.84
+        },
+        {
+          "component": "mobiling",
+          "title": "Mobiling",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "objecting",
+          "title": "Objecting",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
+        },
+        {
+          "component": "observabiliting",
+          "title": "Observabiliting",
+          "axes": {
+            "runtime": 8.0,
+            "reliability": 8.0,
+            "observability": 8.0,
+            "security": 8.0,
+            "traffic": 8.0,
+            "delivery": 8.0,
+            "recovery": 8.0,
+            "overall": 8.0
+          },
+          "overall": 8.0
         },
         {
           "component": "ordering",
@@ -1079,6 +1846,21 @@
             "overall": 8.1
           },
           "overall": 8.09
+        },
+        {
+          "component": "retailing",
+          "title": "Retailing",
+          "axes": {
+            "runtime": 7.8,
+            "reliability": 8.35,
+            "observability": 7.7,
+            "security": 7.7,
+            "traffic": 7.75,
+            "delivery": 7.7,
+            "recovery": 8.3,
+            "overall": 8.3
+          },
+          "overall": 7.95
         },
         {
           "component": "rolling",
@@ -1171,8 +1953,8 @@
           "overall": 8.9
         }
       ],
-      "component_count": 21,
-      "ecosystem_average": 8.48
+      "component_count": 38,
+      "ecosystem_average": 8.04
     },
     {
       "id": "owner",
@@ -1182,57 +1964,57 @@
         {
           "id": "identity",
           "title": "Product Identity",
-          "average": 8.44,
-          "min": 7.6,
+          "average": 8.27,
+          "min": 6.8,
           "max": 9.0
         },
         {
           "id": "consistency",
           "title": "Architecture Consistency",
-          "average": 8.38,
-          "min": 7.8,
-          "max": 8.9
+          "average": 8.13,
+          "min": 6.4,
+          "max": 9.1
         },
         {
           "id": "delivery",
           "title": "Delivery Maturity",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "quality",
           "title": "Quality Depth",
-          "average": 8.43,
-          "min": 6.9,
+          "average": 7.93,
+          "min": 3.8,
           "max": 9.2
         },
         {
           "id": "governance",
           "title": "Governance",
-          "average": 8.59,
-          "min": 6.8,
+          "average": 8.1,
+          "min": 5.5,
           "max": 9.1
         },
         {
           "id": "fit",
           "title": "Ecosystem Fit",
-          "average": 8.34,
+          "average": 8.18,
           "min": 7.3,
           "max": 8.95
         },
         {
           "id": "debt",
           "title": "Technical Debt",
-          "average": 2.6,
-          "min": 2.0,
-          "max": 3.65
+          "average": 2.97,
+          "min": 2.1,
+          "max": 5.9
         },
         {
           "id": "overall",
           "title": "Overall RC",
-          "average": 8.44,
-          "min": 7.4,
+          "average": 8.06,
+          "min": 5.9,
           "max": 9.0
         }
       ],
@@ -1241,14 +2023,14 @@
           "component": "accessing",
           "title": "Accessing",
           "axes": {
-            "identity": 8.8,
-            "consistency": 8.5,
-            "delivery": 8.9,
-            "quality": 8.1,
-            "governance": 8.9,
-            "fit": 8.55,
-            "debt": 2.7,
-            "overall": 8.5
+            "identity": 8.9,
+            "consistency": 9.0,
+            "delivery": 8.5,
+            "quality": 8.6,
+            "governance": 8.5,
+            "fit": 8.65,
+            "debt": 2.2,
+            "overall": 8.6
           },
           "overall": 7.87
         },
@@ -1257,45 +2039,60 @@
           "title": "Addressing",
           "axes": {
             "identity": 8.1,
-            "consistency": 8.9,
-            "delivery": 8.8,
-            "quality": 9.1,
-            "governance": 8.8,
+            "consistency": 9.1,
+            "delivery": 8.7,
+            "quality": 8.7,
+            "governance": 8.7,
             "fit": 8.0,
-            "debt": 2.0,
+            "debt": 2.1,
             "overall": 8.5
           },
-          "overall": 7.78
+          "overall": 7.74
         },
         {
           "component": "analysing",
           "title": "Analysing",
           "axes": {
-            "identity": 7.9,
-            "consistency": 8.1,
-            "delivery": 8.4,
+            "identity": 8.0,
+            "consistency": 8.2,
+            "delivery": 8.0,
             "quality": 7.9,
-            "governance": 8.4,
-            "fit": 7.85,
-            "debt": 3.0,
-            "overall": 8.0
+            "governance": 8.0,
+            "fit": 7.95,
+            "debt": 2.95,
+            "overall": 7.9
           },
-          "overall": 7.44
+          "overall": 7.36
+        },
+        {
+          "component": "anchoring",
+          "title": "Anchoring",
+          "axes": {
+            "identity": 8.3,
+            "consistency": 8.0,
+            "delivery": 8.5,
+            "quality": 7.8,
+            "governance": 8.5,
+            "fit": 8.1,
+            "debt": 3.1,
+            "overall": 7.9
+          },
+          "overall": 7.53
         },
         {
           "component": "applicating",
           "title": "Applicating",
           "axes": {
             "identity": 8.4,
-            "consistency": 8.3,
-            "delivery": 8.5,
-            "quality": 8.7,
-            "governance": 8.5,
+            "consistency": 8.6,
+            "delivery": 8.6,
+            "quality": 9.0,
+            "governance": 8.6,
             "fit": 8.2,
-            "debt": 2.5,
-            "overall": 8.4
+            "debt": 2.2,
+            "overall": 8.6
           },
-          "overall": 7.69
+          "overall": 7.77
         },
         {
           "component": "attaching",
@@ -1313,53 +2110,218 @@
           "overall": 6.86
         },
         {
+          "component": "automating",
+          "title": "Automating",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 6.8,
+            "delivery": 5.5,
+            "quality": 6.8,
+            "governance": 5.5,
+            "fit": 8.0,
+            "debt": 4.2,
+            "overall": 6.3
+          },
+          "overall": 6.39
+        },
+        {
           "component": "billing",
           "title": "Billing",
           "axes": {
             "identity": 8.8,
-            "consistency": 8.6,
-            "delivery": 9.1,
-            "quality": 9.0,
-            "governance": 9.1,
+            "consistency": 8.9,
+            "delivery": 8.6,
+            "quality": 8.4,
+            "governance": 8.6,
             "fit": 8.75,
-            "debt": 2.2,
-            "overall": 8.8
+            "debt": 2.35,
+            "overall": 8.5
           },
-          "overall": 8.04
+          "overall": 7.86
+        },
+        {
+          "component": "boundarying",
+          "title": "Boundarying",
+          "axes": {
+            "identity": 7.8,
+            "consistency": 7.5,
+            "delivery": 6.4,
+            "quality": 6.2,
+            "governance": 6.4,
+            "fit": 7.9,
+            "debt": 4.15,
+            "overall": 7.2
+          },
+          "overall": 6.69
+        },
+        {
+          "component": "canonization",
+          "title": "Canonization",
+          "axes": {
+            "identity": 8.4,
+            "consistency": 8.7,
+            "delivery": 8.5,
+            "quality": 7.4,
+            "governance": 8.5,
+            "fit": 8.2,
+            "debt": 2.95,
+            "overall": 8.2
+          },
+          "overall": 7.61
         },
         {
           "component": "cataloging",
           "title": "Cataloging",
           "axes": {
             "identity": 8.4,
-            "consistency": 8.2,
-            "delivery": 8.7,
-            "quality": 8.8,
-            "governance": 8.7,
+            "consistency": 8.0,
+            "delivery": 8.5,
+            "quality": 8.4,
+            "governance": 8.5,
             "fit": 8.3,
-            "debt": 2.5,
-            "overall": 8.4
+            "debt": 2.8,
+            "overall": 8.2
           },
-          "overall": 7.75
+          "overall": 7.64
+        },
+        {
+          "component": "codexing",
+          "title": "Codexing",
+          "axes": {
+            "identity": 6.8,
+            "consistency": 6.4,
+            "delivery": 6.3,
+            "quality": 3.8,
+            "governance": 6.3,
+            "fit": 7.4,
+            "debt": 5.9,
+            "overall": 5.9
+          },
+          "overall": 6.1
+        },
+        {
+          "component": "commanding",
+          "title": "Commanding",
+          "axes": {
+            "identity": 7.8,
+            "consistency": 6.6,
+            "delivery": 6.5,
+            "quality": 5.8,
+            "governance": 6.5,
+            "fit": 7.4,
+            "debt": 4.8,
+            "overall": 6.6
+          },
+          "overall": 6.5
+        },
+        {
+          "component": "complying",
+          "title": "Complying",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
+        },
+        {
+          "component": "consuming",
+          "title": "Consuming",
+          "axes": {
+            "identity": 8.4,
+            "consistency": 6.8,
+            "delivery": 6.1,
+            "quality": 4.6,
+            "governance": 6.1,
+            "fit": 8.2,
+            "debt": 5.3,
+            "overall": 6.2
+          },
+          "overall": 6.46
+        },
+        {
+          "component": "containerizing",
+          "title": "Containerizing",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
         },
         {
           "component": "discovering",
           "title": "Discovering",
           "axes": {
-            "identity": 8.0,
-            "consistency": 7.8,
-            "delivery": 7.4,
-            "quality": 6.9,
-            "governance": 7.4,
-            "fit": 8.0,
-            "debt": 3.65,
-            "overall": 7.7
+            "identity": 8.5,
+            "consistency": 7.6,
+            "delivery": 8.0,
+            "quality": 8.1,
+            "governance": 8.0,
+            "fit": 8.45,
+            "debt": 3.15,
+            "overall": 8.0
           },
-          "overall": 7.11
+          "overall": 7.47
         },
         {
           "component": "documentating",
           "title": "Documentating",
+          "axes": {
+            "identity": 8.7,
+            "consistency": 8.6,
+            "delivery": 8.8,
+            "quality": 8.4,
+            "governance": 8.8,
+            "fit": 8.05,
+            "debt": 2.5,
+            "overall": 8.4
+          },
+          "overall": 7.78
+        },
+        {
+          "component": "evaluating",
+          "title": "Evaluating",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
+        },
+        {
+          "component": "facting",
+          "title": "Facting",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
+        },
+        {
+          "component": "gating",
+          "title": "Gating",
           "axes": {
             "identity": 8.0,
             "consistency": 8.0,
@@ -1386,6 +2348,21 @@
             "overall": 8.4
           },
           "overall": 7.6
+        },
+        {
+          "component": "interfacing",
+          "title": "Interfacing",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
         },
         {
           "component": "locating",
@@ -1416,6 +2393,51 @@
             "overall": 8.6
           },
           "overall": 7.88
+        },
+        {
+          "component": "mobiling",
+          "title": "Mobiling",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
+        },
+        {
+          "component": "objecting",
+          "title": "Objecting",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
+        },
+        {
+          "component": "observabiliting",
+          "title": "Observabiliting",
+          "axes": {
+            "identity": 8.0,
+            "consistency": 8.0,
+            "delivery": 8.0,
+            "quality": 8.0,
+            "governance": 8.0,
+            "fit": 8.0,
+            "debt": 3.0,
+            "overall": 8.0
+          },
+          "overall": 7.38
         },
         {
           "component": "ordering",
@@ -1461,6 +2483,21 @@
             "overall": 8.1
           },
           "overall": 7.42
+        },
+        {
+          "component": "retailing",
+          "title": "Retailing",
+          "axes": {
+            "identity": 8.2,
+            "consistency": 8.8,
+            "delivery": 7.7,
+            "quality": 8.9,
+            "governance": 7.7,
+            "fit": 7.9,
+            "debt": 2.15,
+            "overall": 8.3
+          },
+          "overall": 7.46
         },
         {
           "component": "rolling",
@@ -1553,8 +2590,8 @@
           "overall": 7.97
         }
       ],
-      "component_count": 21,
-      "ecosystem_average": 7.72
+      "component_count": 38,
+      "ecosystem_average": 7.47
     }
   ],
   "components": [
@@ -1562,248 +2599,334 @@
       "component": "accessing",
       "title": "Accessing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03"
       },
       "profile_axes": {
         "engineering": {
-          "product": 8.8,
-          "architecture": 8.5,
-          "data": 8.45,
-          "api": 8.4,
-          "runtime": 8.4,
-          "reliability": 8.65,
-          "security": 8.9,
-          "delivery": 8.9,
-          "quality": 8.1,
-          "overall": 8.5
+          "product": 8.9,
+          "architecture": 9.0,
+          "data": 8.85,
+          "api": 8.7,
+          "runtime": 8.7,
+          "reliability": 8.6,
+          "security": 8.5,
+          "delivery": 8.5,
+          "quality": 8.6,
+          "overall": 8.6
         },
         "owner": {
-          "identity": 8.8,
-          "consistency": 8.5,
-          "delivery": 8.9,
-          "quality": 8.1,
-          "governance": 8.9,
-          "fit": 8.55,
-          "debt": 2.7,
-          "overall": 8.5
+          "identity": 8.9,
+          "consistency": 9.0,
+          "delivery": 8.5,
+          "quality": 8.6,
+          "governance": 8.5,
+          "fit": 8.65,
+          "debt": 2.2,
+          "overall": 8.6
         },
         "investor": {
-          "product": 8.8,
-          "architecture": 8.5,
-          "delivery": 8.9,
-          "reliability": 8.25,
-          "governance": 8.9,
-          "clarity": 8.55,
-          "overall": 8.5
+          "product": 8.9,
+          "architecture": 9.0,
+          "delivery": 8.5,
+          "reliability": 8.65,
+          "governance": 8.5,
+          "clarity": 8.65,
+          "overall": 8.6
         },
         "operations": {
-          "runtime": 8.4,
-          "reliability": 8.25,
-          "observability": 8.9,
-          "security": 8.9,
-          "traffic": 8.65,
-          "delivery": 8.9,
-          "recovery": 8.5,
-          "overall": 8.5
+          "runtime": 8.7,
+          "reliability": 8.65,
+          "observability": 8.5,
+          "security": 8.5,
+          "traffic": 8.6,
+          "delivery": 8.5,
+          "recovery": 8.55,
+          "overall": 8.6
         }
       },
-      "overall": 8.5,
+      "overall": 8.6,
       "strengths": [
-        "Highest current axis: ops 8.9/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Managed Symfony runtime on port 8011 is healthy and was reused without restart.",
+        "Reset-password check-email route now resolves the existing check-email.html.twig template and returns HTTP 200.",
+        "composer validate --strict --check-lock passes.",
+        "composer audit reports no known security vulnerability advisories.",
+        "The changed PHP resolver passes php -l.",
+        "Canonical App\\Accessing namespace and Symfony-oriented component structure remain intact."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Current HEAD remains without an exact immutable tag.",
+        "Working tree is dirty in .gating/README.md, AGENTS.md, and AccessPageTemplateResolver.php.",
+        "Full exact-HEAD PHPUnit, PHPStan, Gating, schema-parity, Panther, and Playwright suites were not executed in this READ_ONLY window.",
+        "Fresh browser inspection reports 404s for three Interfacing CSS assets and /mandala.svg.",
+        "The general dev-console runtime diagnostic capability is unavailable because tool/dev-console.ps1 is absent in this repository."
       ]
     },
     {
       "component": "addressing",
       "title": "Addressing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03"
       },
       "profile_axes": {
         "engineering": {
           "product": 8.1,
-          "architecture": 8.9,
-          "data": 8.45,
-          "api": 8.4,
-          "runtime": 8.0,
-          "reliability": 8.4,
-          "security": 8.8,
-          "delivery": 8.8,
-          "quality": 9.1,
+          "architecture": 9.1,
+          "data": 8.7,
+          "api": 8.5,
+          "runtime": 8.3,
+          "reliability": 8.5,
+          "security": 8.7,
+          "delivery": 8.7,
+          "quality": 8.7,
           "overall": 8.5
         },
         "owner": {
           "identity": 8.1,
-          "consistency": 8.9,
-          "delivery": 8.8,
-          "quality": 9.1,
-          "governance": 8.8,
+          "consistency": 9.1,
+          "delivery": 8.7,
+          "quality": 8.7,
+          "governance": 8.7,
           "fit": 8.0,
-          "debt": 2.0,
+          "debt": 2.1,
           "overall": 8.5
         },
         "investor": {
           "product": 8.1,
-          "architecture": 8.9,
-          "delivery": 8.8,
-          "reliability": 8.55,
-          "governance": 8.8,
+          "architecture": 9.1,
+          "delivery": 8.7,
+          "reliability": 8.5,
+          "governance": 8.7,
           "clarity": 8.0,
           "overall": 8.5
         },
         "operations": {
-          "runtime": 8.0,
-          "reliability": 8.55,
-          "observability": 8.8,
-          "security": 8.8,
-          "traffic": 8.4,
-          "delivery": 8.8,
-          "recovery": 8.95,
+          "runtime": 8.3,
+          "reliability": 8.5,
+          "observability": 8.7,
+          "security": 8.7,
+          "traffic": 8.5,
+          "delivery": 8.7,
+          "recovery": 8.7,
           "overall": 8.5
         }
       },
       "overall": 8.5,
       "strengths": [
-        "Highest current axis: qa 9.1/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical Addressing Gating is GREEN: 16 rules, 0 failures, with Canon052, Canon056, Canon061, and Canon063 passing.",
+        "PHPUnit is GREEN: 22 tests, 112 assertions, 1 notice, 1 intentional skip.",
+        "Standalone container and runtime smoke checks are GREEN.",
+        "Composer validation and repository PHP lint are GREEN.",
+        "Visual Gallery service is healthy on the configured Tailscale endpoint."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "RC validation is blocked because composer phpstan loads phpstan.neon and rejects checkMissingIterableValueType and checkGenericClassInNonGenericObjectType.",
+        "qa:phpstan using phpstan.neon.dist is not freshly green; analysis encountered a Symfony test-cache file rename failure on Windows.",
+        "The managed 127.0.0.1:8000 process is running, but GET /address/manage returns HTTP 500.",
+        "Functional coverage remains 2/16 (12.5%) and PHPUnit coverage remains HIGH_TEST_DEBT at 32.7% lines, 34.9% methods, and 26.8% branches.",
+        "The worktree is dirty with deletion of .gating/README.md and modification of AGENTS.md; both were preserved untouched."
       ]
     },
     {
       "component": "analysing",
       "title": "Analysing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03"
       },
       "profile_axes": {
         "engineering": {
-          "product": 7.9,
-          "architecture": 8.1,
-          "data": 7.95,
-          "api": 7.95,
+          "product": 8.0,
+          "architecture": 8.2,
+          "data": 8.0,
+          "api": 8.05,
           "runtime": 7.8,
-          "reliability": 8.1,
-          "security": 8.4,
-          "delivery": 8.4,
+          "reliability": 7.9,
+          "security": 8.0,
+          "delivery": 8.0,
           "quality": 7.9,
-          "overall": 8.0
+          "overall": 7.9
         },
         "owner": {
-          "identity": 7.9,
-          "consistency": 8.1,
-          "delivery": 8.4,
+          "identity": 8.0,
+          "consistency": 8.2,
+          "delivery": 8.0,
           "quality": 7.9,
-          "governance": 8.4,
-          "fit": 7.85,
-          "debt": 3.0,
-          "overall": 8.0
+          "governance": 8.0,
+          "fit": 7.95,
+          "debt": 2.95,
+          "overall": 7.9
         },
         "investor": {
-          "product": 7.9,
-          "architecture": 8.1,
-          "delivery": 8.4,
+          "product": 8.0,
+          "architecture": 8.2,
+          "delivery": 8.0,
           "reliability": 7.85,
-          "governance": 8.4,
-          "clarity": 7.85,
-          "overall": 8.0
+          "governance": 8.0,
+          "clarity": 7.95,
+          "overall": 7.9
         },
         "operations": {
           "runtime": 7.8,
           "reliability": 7.85,
-          "observability": 8.4,
-          "security": 8.4,
-          "traffic": 8.1,
-          "delivery": 8.4,
-          "recovery": 8.15,
-          "overall": 8.0
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 7.9,
+          "delivery": 8.0,
+          "recovery": 7.95,
+          "overall": 7.9
         }
       },
-      "overall": 8.0,
+      "overall": 7.9,
       "strengths": [
-        "Highest current axis: ops 8.4/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Composer metadata validates cleanly with --strict --check-lock.",
+        "Canonical layer scan is green with 186 files, zero duplicate basenames, zero source-domain candidates, and zero InterfaceInterface anomalies.",
+        "Symfony standalone smoke boots successfully under PHP 8.4.13 and Symfony 8.1.6.",
+        "Repository contains extensive PHPUnit, PHPStan max, schema, Gating, Playwright, migration-parity, and behavioral coverage infrastructure.",
+        "The /status endpoint has both kernel-level and Playwright behavioral coverage."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Fresh PHPStan max validation fails with two return-type violations in AnalyticsAnalysingEnvironmentConfigService.",
+        "Managed runtime on 127.0.0.1:8098 is stopped and /status currently returns connection refused.",
+        "The worktree contains seven changes and is not an immutable release candidate.",
+        "The branch is three commits ahead of its configured upstream and HEAD has no exact release tag.",
+        "composer.json contains duplicate ../Gating path repository declarations.",
+        "The staged deletion of analytics-domain-hygiene-guard.php is not accompanied by fresh proof of equivalent canonical enforcement."
+      ]
+    },
+    {
+      "component": "anchoring",
+      "title": "Anchoring",
+      "snapshot": {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.3,
+          "architecture": 8.0,
+          "data": 8.05,
+          "api": 7.95,
+          "runtime": 8.1,
+          "reliability": 8.3,
+          "security": 8.5,
+          "delivery": 8.5,
+          "quality": 7.8,
+          "overall": 7.9
+        },
+        "owner": {
+          "identity": 8.3,
+          "consistency": 8.0,
+          "delivery": 8.5,
+          "quality": 7.8,
+          "governance": 8.5,
+          "fit": 8.1,
+          "debt": 3.1,
+          "overall": 7.9
+        },
+        "investor": {
+          "product": 8.3,
+          "architecture": 8.0,
+          "delivery": 8.5,
+          "reliability": 7.95,
+          "governance": 8.5,
+          "clarity": 8.1,
+          "overall": 7.9
+        },
+        "operations": {
+          "runtime": 8.1,
+          "reliability": 7.95,
+          "observability": 8.5,
+          "security": 8.5,
+          "traffic": 8.3,
+          "delivery": 8.5,
+          "recovery": 8.15,
+          "overall": 7.9
+        }
+      },
+      "overall": 7.9,
+      "strengths": [
+        "CLI deterministic tests pass: 3/3 files and 3/3 tests.",
+        "Verify-service deterministic test passes: 1/1 file and 1/1 test.",
+        "Repository contains substantial verification, anchoring, observability, canary, recovery, deployment, SDK, OpenAPI, and operational documentation.",
+        "An existing listener on documented port 8080 responds successfully to GET /health."
+      ],
+      "risks": [
+        "public/openapi/verify.yaml and doc/service-verify.md expose POST /verify/record while src/service/verify/server.ts implements POST /verify.",
+        "The listener on port 8080 does not mirror current server.ts: /health lacks the current ts field and /batches is absent.",
+        "npm audit fails for both CLI and verify-service dependency trees with high-severity findings.",
+        "Registry default branch master disagrees with repository branch main.",
+        "The worktree contains one modified tracked file and three untracked files.",
+        "No exact Git tag identifies the assessed commit.",
+        "No origin remote or upstream is configured in the inspected local repository."
       ]
     },
     {
       "component": "applicating",
       "title": "Applicating",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-27",
+        "label": "assessment-2026-09-27"
       },
       "profile_axes": {
         "engineering": {
           "product": 8.4,
-          "architecture": 8.3,
-          "data": 8.15,
-          "api": 8.15,
-          "runtime": 8.0,
-          "reliability": 8.25,
-          "security": 8.5,
-          "delivery": 8.5,
-          "quality": 8.7,
-          "overall": 8.4
+          "architecture": 8.6,
+          "data": 8.4,
+          "api": 8.3,
+          "runtime": 8.2,
+          "reliability": 8.4,
+          "security": 8.6,
+          "delivery": 8.6,
+          "quality": 9.0,
+          "overall": 8.6
         },
         "owner": {
           "identity": 8.4,
-          "consistency": 8.3,
-          "delivery": 8.5,
-          "quality": 8.7,
-          "governance": 8.5,
+          "consistency": 8.6,
+          "delivery": 8.6,
+          "quality": 9.0,
+          "governance": 8.6,
           "fit": 8.2,
-          "debt": 2.5,
-          "overall": 8.4
+          "debt": 2.2,
+          "overall": 8.6
         },
         "investor": {
           "product": 8.4,
-          "architecture": 8.3,
-          "delivery": 8.5,
-          "reliability": 8.35,
-          "governance": 8.5,
+          "architecture": 8.6,
+          "delivery": 8.6,
+          "reliability": 8.6,
+          "governance": 8.6,
           "clarity": 8.2,
-          "overall": 8.4
+          "overall": 8.6
         },
         "operations": {
-          "runtime": 8.0,
-          "reliability": 8.35,
-          "observability": 8.5,
-          "security": 8.5,
-          "traffic": 8.25,
-          "delivery": 8.5,
-          "recovery": 8.6,
-          "overall": 8.4
+          "runtime": 8.2,
+          "reliability": 8.6,
+          "observability": 8.6,
+          "security": 8.6,
+          "traffic": 8.4,
+          "delivery": 8.6,
+          "recovery": 8.8,
+          "overall": 8.6
         }
       },
-      "overall": 8.4,
+      "overall": 8.6,
       "strengths": [
-        "Highest current axis: qa 8.7/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Current deterministic validation passes: Composer manifest validation, PHP lint, coding style, repository-native PHPStan, PHPUnit, and Gating.",
+        "PHPStan runs at level max over src and tests and currently reports no errors.",
+        "PHPUnit exposes unit, integration, functional, and Panther suites; the current run passes 14 tests and 43 assertions.",
+        "Gating reports zero failed rules and confirms typed-layer placement, forbidden-architecture absence, platform constraints, mutation safety, and secret scanning.",
+        "Release, rollback, threat-model, observability, Symfony, Doctrine, Kubernetes, Helm, and container operational surfaces are materially documented.",
+        "The post-verification Git status is unchanged from baseline, so verification introduced no tracked repository drift."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "The worktree remains dirty under .gating, including one modified file and a substantial untracked local Gating materialization.",
+        "The Console MCP generic phpstan gate preset is miswired to a nonexistent Composer script named phpstan; the repository correctly exposes stan and that canonical script passes.",
+        "Gating skips profile.contract_validity and namespace.profile_match when no profile is supplied, so those two checks were not exercised by the current target-only invocation.",
+        "Observability documentation explicitly does not claim production-grade OpenTelemetry export, distributed tracing, or platform dashboards.",
+        "The repository has no exact Git tag at the assessed commit, so release identity is commit-based rather than tag-based."
       ]
     },
     {
@@ -1811,21 +2934,7 @@
       "title": "Attaching",
       "snapshot": {
         "date": "2026-04-06",
-        "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/attaching",
-          "assessed_branch": "master",
-          "assessed_commit": "44c55dcf03ed7f71b2d3834ada44cc8432f7b208",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "44c55dcf03ed7f71b2d3834ada44cc8432f7b208",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        }
+        "label": "assessment-2026-04-06"
       },
       "profile_axes": {
         "engineering": {
@@ -1887,199 +2996,488 @@
       ]
     },
     {
+      "component": "automating",
+      "title": "Automating",
+      "snapshot": {
+        "date": "2026-10-02",
+        "label": "assessment-2026-10-02"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 6.8,
+          "data": 6.0,
+          "api": 7.4,
+          "runtime": 5.2,
+          "reliability": 5.35,
+          "security": 5.5,
+          "delivery": 5.5,
+          "quality": 6.8,
+          "overall": 6.3
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 6.8,
+          "delivery": 5.5,
+          "quality": 6.8,
+          "governance": 5.5,
+          "fit": 8.0,
+          "debt": 4.2,
+          "overall": 6.3
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 6.8,
+          "delivery": 5.5,
+          "reliability": 6.0,
+          "governance": 5.5,
+          "clarity": 8.0,
+          "overall": 6.3
+        },
+        "operations": {
+          "runtime": 5.2,
+          "reliability": 6.0,
+          "observability": 5.5,
+          "security": 5.5,
+          "traffic": 5.35,
+          "delivery": 5.5,
+          "recovery": 6.15,
+          "overall": 6.3
+        }
+      },
+      "overall": 6.3,
+      "strengths": [
+        "The repository has a clear automation-kit structure with .automation assets, synchronization tooling, consumer material, and GitHub workflow automation.",
+        "The previously captured worker test suite passed 3/3.",
+        "Console MCP resolved the repository correctly and confirmed the supplied deterministic Git baseline.",
+        "The visual artifact gallery service is healthy."
+      ],
+      "risks": [
+        "ShouldThrottle references zipName, consumerSlug, and tag outside the function's established execution context under Set-StrictMode.",
+        "targetRoot is configured as '.', while the modified sync path recursively removes targetRoot before copying payload content.",
+        "Local master is 15 commits behind origin/master and Git synchronization is blocked by the dirty worktree.",
+        "The worktree contains six staged, modified, deleted, or untracked paths.",
+        "No deterministic PowerShell validation suite for the critical synchronization path is evidenced.",
+        "The generic RC validator detected no runnable validation commands and therefore its green diagnostic is not sufficient behavioral evidence."
+      ]
+    },
+    {
       "component": "billing",
       "title": "Billing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-10-02",
+        "label": "assessment-2026-10-02"
       },
       "profile_axes": {
         "engineering": {
           "product": 8.8,
-          "architecture": 8.6,
+          "architecture": 8.9,
           "data": 8.55,
-          "api": 8.65,
-          "runtime": 8.5,
-          "reliability": 8.8,
-          "security": 9.1,
-          "delivery": 9.1,
-          "quality": 9.0,
-          "overall": 8.8
+          "api": 8.8,
+          "runtime": 8.2,
+          "reliability": 8.4,
+          "security": 8.6,
+          "delivery": 8.6,
+          "quality": 8.4,
+          "overall": 8.5
         },
         "owner": {
           "identity": 8.8,
-          "consistency": 8.6,
-          "delivery": 9.1,
-          "quality": 9.0,
-          "governance": 9.1,
+          "consistency": 8.9,
+          "delivery": 8.6,
+          "quality": 8.4,
+          "governance": 8.6,
           "fit": 8.75,
-          "debt": 2.2,
-          "overall": 8.8
+          "debt": 2.35,
+          "overall": 8.5
         },
         "investor": {
           "product": 8.8,
-          "architecture": 8.6,
-          "delivery": 9.1,
-          "reliability": 8.75,
-          "governance": 9.1,
+          "architecture": 8.9,
+          "delivery": 8.6,
+          "reliability": 8.3,
+          "governance": 8.6,
           "clarity": 8.75,
-          "overall": 8.8
+          "overall": 8.5
         },
         "operations": {
-          "runtime": 8.5,
-          "reliability": 8.75,
-          "observability": 9.1,
-          "security": 9.1,
-          "traffic": 8.8,
-          "delivery": 9.1,
-          "recovery": 9.05,
-          "overall": 8.8
+          "runtime": 8.2,
+          "reliability": 8.3,
+          "observability": 8.6,
+          "security": 8.6,
+          "traffic": 8.4,
+          "delivery": 8.6,
+          "recovery": 8.5,
+          "overall": 8.5
         }
       },
-      "overall": 8.8,
+      "overall": 8.5,
       "strengths": [
-        "Highest current axis: ops 9.1/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Tenant-aware Billing ownership is explicitly separated from Paying, Subscripting, and Taxating responsibilities.",
+        "Composer validation with strict lock checking is GREEN in the current Console MCP execution.",
+        "Composer security audit is GREEN with no vulnerability advisories reported.",
+        "Deptrac and PHPUnit evidence in the supplied assessment remains materially positive.",
+        "The repository declares layered unit, integration, contract, Panther, and Playwright verification surfaces.",
+        "Current live workspace drift is six visible entries rather than the stale 37-entry narrative in the prior metric summary."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "PHPStan remains a deterministic RC blocker with four reported return-type errors in BillingCredentialConfigService and BillingEnvironmentConfigService. fileciteturn13file0L43-L53",
+        "The existing 127.0.0.1:8000 health probe returns HTTP 500 and is not owned by a healthy managed Billing runtime.",
+        "composer.prod.json still identifies the license as proprietary while composer.json uses PolyForm-Noncommercial-1.0.0.",
+        "The production and development Composer manifests are not yet a fully proven parity pair.",
+        "master is five commits ahead of origin/master and the workspace contains six modified, deleted, or untracked entries.",
+        "The assessed HEAD has no exact release tag. fileciteturn13file0L95-L127",
+        "Full integration, package-smoke, Panther, Playwright, and new-user/existing-user cohort evidence was not reproduced during this READ_ONLY window."
+      ]
+    },
+    {
+      "component": "boundarying",
+      "title": "Boundarying",
+      "snapshot": {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 7.8,
+          "architecture": 7.5,
+          "data": 7.75,
+          "api": 7.75,
+          "runtime": 8.0,
+          "reliability": 7.2,
+          "security": 6.4,
+          "delivery": 6.4,
+          "quality": 6.2,
+          "overall": 7.2
+        },
+        "owner": {
+          "identity": 7.8,
+          "consistency": 7.5,
+          "delivery": 6.4,
+          "quality": 6.2,
+          "governance": 6.4,
+          "fit": 7.9,
+          "debt": 4.15,
+          "overall": 7.2
+        },
+        "investor": {
+          "product": 7.8,
+          "architecture": 7.5,
+          "delivery": 6.4,
+          "reliability": 7.1,
+          "governance": 6.4,
+          "clarity": 7.9,
+          "overall": 7.2
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 7.1,
+          "observability": 6.4,
+          "security": 6.4,
+          "traffic": 7.2,
+          "delivery": 6.4,
+          "recovery": 6.3,
+          "overall": 7.2
+        }
+      },
+      "overall": 7.2,
+      "strengths": [
+        "Clear separation of common/global/domain boundary specifications, consumer/canonization copies, schemas, and evidence mapping.",
+        "Explicit machine-readable boundary and evidence-map schemas are present.",
+        "The evidence contract defines concrete expected compliance artifacts for shared-database, cross-domain import, foreign-database access, contract-presence, and event-naming checks.",
+        "Console MCP resolved the requested Boundarying workspace successfully and deterministic repository inspection was possible.",
+        "Boundary domain inventory is explicit and covers the current SmartResponsor component set."
+      ],
+      "risks": [
+        "All substantive Boundarying implementation files remain untracked, so commit 03d6277 does not reproduce the assessed working tree.",
+        "AGENTS.md forbids src/Domain and src/DomainInterface while boundary-common.yaml explicitly permits both roots.",
+        "The conflicting boundary-common policy is duplicated under canonization/common, increasing canon-drift blast radius.",
+        "tool/validate-boundary.ps1 starts with a stray backslash before Param, invalidating a clean PowerShell parameter-block entry.",
+        "tool/validate-boundary.sh also starts with a stray backslash before the shebang, so its interpreter declaration is not the first line.",
+        "No actions/checkout or runs-on declaration was found across the current repository text, so executable GitHub Actions validation remains unsubstantiated.",
+        "Expected report/evidence outputs are documented, but no boundary-summary evidence artifact was found by deterministic repository search.",
+        "There is no Composer, npm, PHPUnit, PHPStan, or Symfony application manifest evidenced for this repository, so those conventional gates are not applicable from the current repository facts."
+      ]
+    },
+    {
+      "component": "canonization",
+      "title": "Canonization",
+      "snapshot": {
+        "date": "2026-09-28",
+        "label": "assessment-2026-09-28"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.4,
+          "architecture": 8.7,
+          "data": 8.35,
+          "api": 8.35,
+          "runtime": 8.0,
+          "reliability": 8.25,
+          "security": 8.5,
+          "delivery": 8.5,
+          "quality": 7.4,
+          "overall": 8.2
+        },
+        "owner": {
+          "identity": 8.4,
+          "consistency": 8.7,
+          "delivery": 8.5,
+          "quality": 7.4,
+          "governance": 8.5,
+          "fit": 8.2,
+          "debt": 2.95,
+          "overall": 8.2
+        },
+        "investor": {
+          "product": 8.4,
+          "architecture": 8.7,
+          "delivery": 8.5,
+          "reliability": 7.7,
+          "governance": 8.5,
+          "clarity": 8.2,
+          "overall": 8.2
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 7.7,
+          "observability": 8.5,
+          "security": 8.5,
+          "traffic": 8.25,
+          "delivery": 8.5,
+          "recovery": 7.95,
+          "overall": 8.2
+        }
+      },
+      "overall": 8.2,
+      "strengths": [
+        "Repository identity is explicit: authoritative textual canon plus owner-side policy tooling.",
+        "The root contract, AGENTS projection, canonical Rule tree, GUARD_MATRIX, executable gate pack, and GitHub workflows provide strong governance structure.",
+        "composer validate --strict --check-lock passed.",
+        "RC validation returned rc_diagnostic_green with zero canon issues.",
+        "Standalone Inspecting execution completed successfully with zero reported findings.",
+        "Pre-existing Canon029 and GUARD_MATRIX modifications were preserved without modification or commingling."
+      ],
+      "risks": [
+        "Inspecting reported no active analyzers or metrics, so its zero-finding result is not equivalent to deep static-analysis coverage.",
+        "The deterministic facts expose no PHPStan configuration, PHPUnit configuration, or Composer quality scripts.",
+        "Canon029 currently states that canonical PHP repositories require PHPStan plus PHP-CS-Fixer dependencies/configuration/execution paths, while this repository's composer.json only evidences PHP-CS-Fixer.",
+        "Runtime, behavioral UI, cohort, and market evidence are absent or inapplicable from the repository evidence supplied.",
+        "The worktree remains dirty because of two pre-existing user modifications plus the task-owned CMCP_CHANGELOG.md update."
       ]
     },
     {
       "component": "cataloging",
       "title": "Cataloging",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29"
       },
       "profile_axes": {
         "engineering": {
           "product": 8.4,
-          "architecture": 8.2,
-          "data": 8.25,
-          "api": 8.2,
+          "architecture": 8.0,
+          "data": 8.15,
+          "api": 8.1,
           "runtime": 8.3,
-          "reliability": 8.5,
-          "security": 8.7,
-          "delivery": 8.7,
-          "quality": 8.8,
-          "overall": 8.4
+          "reliability": 8.4,
+          "security": 8.5,
+          "delivery": 8.5,
+          "quality": 8.4,
+          "overall": 8.2
         },
         "owner": {
           "identity": 8.4,
-          "consistency": 8.2,
-          "delivery": 8.7,
-          "quality": 8.8,
-          "governance": 8.7,
+          "consistency": 8.0,
+          "delivery": 8.5,
+          "quality": 8.4,
+          "governance": 8.5,
           "fit": 8.3,
-          "debt": 2.5,
-          "overall": 8.4
+          "debt": 2.8,
+          "overall": 8.2
         },
         "investor": {
           "product": 8.4,
-          "architecture": 8.2,
-          "delivery": 8.7,
-          "reliability": 8.55,
-          "governance": 8.7,
+          "architecture": 8.0,
+          "delivery": 8.5,
+          "reliability": 8.35,
+          "governance": 8.5,
           "clarity": 8.3,
-          "overall": 8.4
+          "overall": 8.2
         },
         "operations": {
           "runtime": 8.3,
-          "reliability": 8.55,
-          "observability": 8.7,
-          "security": 8.7,
-          "traffic": 8.5,
-          "delivery": 8.7,
-          "recovery": 8.75,
-          "overall": 8.4
+          "reliability": 8.35,
+          "observability": 8.5,
+          "security": 8.5,
+          "traffic": 8.4,
+          "delivery": 8.5,
+          "recovery": 8.45,
+          "overall": 8.2
         }
       },
-      "overall": 8.4,
+      "overall": 8.2,
       "strengths": [
-        "Highest current axis: qa 8.8/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Composer manifest validates successfully with --strict --check-lock.",
+        "Console MCP changed-PHP lint returned green across its 100-file tracked batch.",
+        "PHPStan is configured at level max for both src and tests.",
+        "PHPUnit, Panther and Playwright test surfaces are explicitly configured.",
+        "Repository provides extensive machine-readable RC, runtime, security, boundary, migration, idempotency and search readiness reports.",
+        "CI, OpenAPI contracts, Doctrine migrations, observability, security and canary surfaces are materially present.",
+        "RC diagnostic reports no hard blocker; its placeholder warning is a false positive against legitimate UI contract placeholder keys."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Current workspace is heavily dirty: 340 status entries and 252 changed files, so HEAD alone does not represent the assessed implementation.",
+        "The active migration removes or relocates many services, interfaces, infrastructure classes and configuration files; full integration gates were not executed under this READ_ONLY task.",
+        "Repository documentation explicitly says the RC line is not yet final canon-clean and still carries mixed Category/Catalog compatibility vocabulary.",
+        "Managed Symfony runtime on 127.0.0.1:8000 was not running, so current browser-facing behavior was not verified.",
+        "Admin routes and UI links are being changed to /catalog/... paths; configured Playwright evidence exists but could not be regenerated without an execution path that may write test artifacts.",
+        "CI depends on Automater GitHub App credentials and sibling repository checkout, adding an external operational dependency."
       ]
     },
     {
-      "component": "discovering",
-      "title": "Discovering",
+      "component": "codexing",
+      "title": "Codexing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29"
       },
       "profile_axes": {
         "engineering": {
-          "product": 8.0,
-          "architecture": 7.8,
-          "data": 7.75,
-          "api": 7.9,
-          "runtime": 7.7,
-          "reliability": 7.55,
-          "security": 7.4,
-          "delivery": 7.4,
-          "quality": 6.9,
-          "overall": 7.7
+          "product": 6.8,
+          "architecture": 6.4,
+          "data": 6.2,
+          "api": 7.2,
+          "runtime": 6.0,
+          "reliability": 6.15,
+          "security": 6.3,
+          "delivery": 6.3,
+          "quality": 3.8,
+          "overall": 5.9
         },
         "owner": {
-          "identity": 8.0,
-          "consistency": 7.8,
-          "delivery": 7.4,
-          "quality": 6.9,
-          "governance": 7.4,
-          "fit": 8.0,
-          "debt": 3.65,
-          "overall": 7.7
+          "identity": 6.8,
+          "consistency": 6.4,
+          "delivery": 6.3,
+          "quality": 3.8,
+          "governance": 6.3,
+          "fit": 7.4,
+          "debt": 5.9,
+          "overall": 5.9
         },
         "investor": {
-          "product": 8.0,
-          "architecture": 7.8,
-          "delivery": 7.4,
-          "reliability": 7.3,
-          "governance": 7.4,
-          "clarity": 8.0,
-          "overall": 7.7
+          "product": 6.8,
+          "architecture": 6.4,
+          "delivery": 6.3,
+          "reliability": 4.9,
+          "governance": 6.3,
+          "clarity": 7.4,
+          "overall": 5.9
         },
         "operations": {
-          "runtime": 7.7,
-          "reliability": 7.3,
-          "observability": 7.4,
-          "security": 7.4,
-          "traffic": 7.55,
-          "delivery": 7.4,
-          "recovery": 7.15,
-          "overall": 7.7
+          "runtime": 6.0,
+          "reliability": 4.9,
+          "observability": 6.3,
+          "security": 6.3,
+          "traffic": 6.15,
+          "delivery": 6.3,
+          "recovery": 5.05,
+          "overall": 5.9
         }
       },
-      "overall": 7.7,
+      "overall": 5.9,
       "strengths": [
-        "Highest current axis: product 8.0/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "The dispatcher has a clear execution path from envelope parsing through Codex execution, patch validation, commit/push, PR creation, and optional merge handling.",
+        "Execution artifacts are persisted per consumer/envelope, including prompt, Codex output, patch, status, changed-file list, and PR metadata.",
+        "Patch mode performs `git apply --check` before applying a generated patch and stops on native-command failure.",
+        "A reusable GitHub security workflow is configured for push, pull request, manual dispatch, and scheduled execution.",
+        "Repository governance is explicitly documented in AGENTS.md."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "The master branch has no commits and every visible repository asset is currently untracked.",
+        "There is no composer.json, package.json, PHPUnit, PHPStan, or equivalent repository-local validation stack.",
+        "The RC validator detected zero validation commands, so its green diagnostic is not evidence of tested behavior.",
+        "run.sh is empty, leaving the advertised shell entry point without implementation.",
+        "Tracked-looking `.bak` copies duplicate the PowerShell implementation and create drift risk.",
+        "Historical execution evidence is incomplete: the inspected locating-l1 run has changed/status artifacts but an empty PR artifact, while expected locating-l3 status/changed/PR artifacts were absent.",
+        "No evidence supports a market-position assessment."
       ]
     },
     {
-      "component": "documentating",
-      "title": "Documentating",
+      "component": "commanding",
+      "title": "Commanding",
       "snapshot": {
-        "date": "2026-04-05",
-        "label": "contract-tightening",
-        "ref": "master",
-        "origin": "quality-atlas dry-run assessment"
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 7.8,
+          "architecture": 6.6,
+          "data": 6.4,
+          "api": 6.8,
+          "runtime": 6.2,
+          "reliability": 6.35,
+          "security": 6.5,
+          "delivery": 6.5,
+          "quality": 5.8,
+          "overall": 6.6
+        },
+        "owner": {
+          "identity": 7.8,
+          "consistency": 6.6,
+          "delivery": 6.5,
+          "quality": 5.8,
+          "governance": 6.5,
+          "fit": 7.4,
+          "debt": 4.8,
+          "overall": 6.6
+        },
+        "investor": {
+          "product": 7.8,
+          "architecture": 6.6,
+          "delivery": 6.5,
+          "reliability": 6.0,
+          "governance": 6.5,
+          "clarity": 7.4,
+          "overall": 6.6
+        },
+        "operations": {
+          "runtime": 6.2,
+          "reliability": 6.0,
+          "observability": 6.5,
+          "security": 6.5,
+          "traffic": 6.35,
+          "delivery": 6.5,
+          "recovery": 6.15,
+          "overall": 6.6
+        }
+      },
+      "overall": 6.6,
+      "strengths": [
+        "README.md and MANIFEST.md clearly describe Commanding as the producer/source-of-truth layer with embedded dot copies as consumer projections.",
+        "commanding.sh and run.sh expose a broad, structured command surface covering tests, QA, runtime, data, repository, diagnostics, infrastructure, health, support bundles, and agent preparation.",
+        "The reusable .sandbox proving application has App\\\\ PSR-4 namespace configuration, Symfony Console commands, HTTP probe routes, PHPUnit configuration, Doctrine integration, and explicit sandbox/watchdog policy documents.",
+        "Operational infrastructure is substantial: Docker definitions, health probes, logging conventions, Git helpers, runtime menus, and a persistent visual-gallery service are present.",
+        "Console MCP reports the standalone Inspecting engine as available with its native analyzer for this repository."
+      ],
+      "risks": [
+        "Deterministic repository capture is RED with 506 dirty status entries and no HEAD change; this prevents an RC-clean assessment.",
+        "The staged index contains a large .sandbox/vendor dependency tree, contrary to the repository canon that generated vendor trees should not be part of source analysis or committed artifacts.",
+        "The entire tracked .commanding projection is currently deleted while the producer scripts are simultaneously undergoing extensive unstaged edits, creating high projection/export consistency risk.",
+        ".sandbox/composer.json requires Symfony ^7.3 even though AGENTS.md declares Symfony 8.x+ as the repository canon.",
+        "README.md and MANIFEST.md describe a root Symfony proving application with root composer.json/src/config/tests markers, while the observed repository facts place the application under .sandbox and report no root composer.json.",
+        ".sandbox/policy/entrypoints.yaml has structurally suspicious indentation around the smoke entrypoint and should be validated before relying on it as an executable contract.",
+        "The existing port-8000 runtime was not Console-MCP-managed and answered /health with HTTP 404; under REUSE_EXISTING_FIRST it was deliberately not restarted.",
+        "QA evidence is shallow for the size of the operational surface: the inspected sandbox exposes a basic KernelBootTest and PHPUnit suites, while root PHPStan configuration is absent."
+      ]
+    },
+    {
+      "component": "complying",
+      "title": "Complying",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2131,17 +3529,458 @@
       ],
       "risks": [
         "Dry-run mode does not perform a live AI verdict.",
-        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided."
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "consuming",
+      "title": "Consuming",
+      "snapshot": {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.4,
+          "architecture": 6.8,
+          "data": 6.2,
+          "api": 7.4,
+          "runtime": 5.6,
+          "reliability": 5.85,
+          "security": 6.1,
+          "delivery": 6.1,
+          "quality": 4.6,
+          "overall": 6.2
+        },
+        "owner": {
+          "identity": 8.4,
+          "consistency": 6.8,
+          "delivery": 6.1,
+          "quality": 4.6,
+          "governance": 6.1,
+          "fit": 8.2,
+          "debt": 5.3,
+          "overall": 6.2
+        },
+        "investor": {
+          "product": 8.4,
+          "architecture": 6.8,
+          "delivery": 6.1,
+          "reliability": 5.1,
+          "governance": 6.1,
+          "clarity": 8.2,
+          "overall": 6.2
+        },
+        "operations": {
+          "runtime": 5.6,
+          "reliability": 5.1,
+          "observability": 6.1,
+          "security": 6.1,
+          "traffic": 5.85,
+          "delivery": 6.1,
+          "recovery": 5.35,
+          "overall": 6.2
+        }
+      },
+      "overall": 6.2,
+      "strengths": [
+        "README defines Consuming as a deliberately small operational utility with explicit discovery and synchronization boundaries.",
+        "The root engine validates destination paths against repository boundaries and verifies downloaded artifacts with SHA-256 before application.",
+        "The canonical root policy uses dot-folder autodiscovery with explicit ignored-folder policy rather than legacy pack enumeration.",
+        "Scheduled, manual, and repository-dispatch workflow triggers are defined, with report artifact upload and GitHub App credential handling.",
+        "Repository scope resolved successfully through Console MCP and tracked files remained unchanged during this read-only assessment."
+      ],
+      "risks": [
+        "The active .github/workflows/consuming.yml checks for and invokes .consuming/consuming-engine.ps1, which does not exist; the workflow therefore fails before the consuming engine can run when credentials are configured.",
+        "Workflows and README expose CONSUMING_SOURCE_TOKEN, but both engine implementations read AUTOMATE_SOURCE_TOKEN/AUTOMATER_SOURCE_TOKEN instead, causing the documented source-token input to be ignored and normally falling back to GITHUB_TOKEN.",
+        "Root and .consuming copies of policy, workflow, and engine logic have materially diverged, creating multiple competing operational contracts.",
+        "No Pester or other repository test harness was evidenced, so discovery, checksum, path-boundary, throttling, archive fallback, and commit behavior lack deterministic regression coverage.",
+        "The working tree contains an unrelated untracked AGENTS.md, so automated git add -A behavior could capture unrelated files if the engine is run in a mutable context."
+      ]
+    },
+    {
+      "component": "containerizing",
+      "title": "Containerizing",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "discovering",
+      "title": "Discovering",
+      "snapshot": {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.5,
+          "architecture": 7.6,
+          "data": 7.85,
+          "api": 8.0,
+          "runtime": 8.1,
+          "reliability": 8.05,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.1,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.5,
+          "consistency": 7.6,
+          "delivery": 8.0,
+          "quality": 8.1,
+          "governance": 8.0,
+          "fit": 8.45,
+          "debt": 3.15,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.5,
+          "architecture": 7.6,
+          "delivery": 8.0,
+          "reliability": 8.1,
+          "governance": 8.0,
+          "clarity": 8.45,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.1,
+          "reliability": 8.1,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.05,
+          "delivery": 8.0,
+          "recovery": 8.05,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Clear resource-discovery product identity with public UI, management UI, JSON API, ranking, feedback, diagnostics, and operational discovery capabilities.",
+        "Explicit OpenAPI 3.1 contract covers versioned /api/v1/discovery operations plus deprecated compatibility endpoints.",
+        "Concrete endpoint protection includes management/write tokens, payload/content-type checks, rate limiting, correlation IDs, security headers, and request-surface policy.",
+        "Repository exposes Unit, Functional, Contract, Behavioral, and Playwright verification surfaces together with PHPStan and PHP-CS-Fixer quality gates.",
+        "Strict composer validation passed in this assessment and composer audit reported no known vulnerability advisories.",
+        "Local master is synchronized with origin/master at the assessed HEAD."
+      ],
+      "risks": [
+        "Working tree was already dirty before assessment: .gating/README.md is deleted and AGENTS.md is modified; neither was changed during this READ_ONLY run.",
+        "Canonicalization audit expectations have drifted from the implemented namespace/topology: it expects src/Subscriber/Discovery and other older App-root paths while current classes remain under App\\Discovering and src/EventSubscriber.",
+        "Because repository mutation is forbidden, test/runtime scripts that can create caches, databases, coverage, or result artifacts were not freshly executed.",
+        "Historical runtime and browser evidence is strong but does not substitute for a fresh current-HEAD behavioral/runtime pass.",
+        "No exact Git tag exists for the assessed HEAD."
+      ]
+    },
+    {
+      "component": "documentating",
+      "title": "Documentating",
+      "snapshot": {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.7,
+          "architecture": 8.6,
+          "data": 8.35,
+          "api": 8.0,
+          "runtime": 8.1,
+          "reliability": 8.45,
+          "security": 8.8,
+          "delivery": 8.8,
+          "quality": 8.4,
+          "overall": 8.4
+        },
+        "owner": {
+          "identity": 8.7,
+          "consistency": 8.6,
+          "delivery": 8.8,
+          "quality": 8.4,
+          "governance": 8.8,
+          "fit": 8.05,
+          "debt": 2.5,
+          "overall": 8.4
+        },
+        "investor": {
+          "product": 8.7,
+          "architecture": 8.6,
+          "delivery": 8.8,
+          "reliability": 8.25,
+          "governance": 8.8,
+          "clarity": 8.05,
+          "overall": 8.4
+        },
+        "operations": {
+          "runtime": 8.1,
+          "reliability": 8.25,
+          "observability": 8.8,
+          "security": 8.8,
+          "traffic": 8.45,
+          "delivery": 8.8,
+          "recovery": 8.6,
+          "overall": 8.4
+        }
+      },
+      "overall": 8.4,
+      "strengths": [
+        "npm test passes the deterministic Documentating content contract.",
+        "Canonical Antora build and GitHub Pages publication are automated.",
+        "Quality Atlas assessment is scheduled and supports AI-backed responses mode.",
+        "Repository ownership rules explicitly define Documentating as the platform-wide documentation owner."
+      ],
+      "risks": [
+        "The working tree contains 85 modified or untracked paths, weakening release-baseline traceability.",
+        "HEAD has no exact Git tag.",
+        "The configured component report path .antora-src/modules/ROOT/pages/component/documentating/report/index.adoc is currently absent.",
+        "Verification evidence is concentrated on content-contract checks rather than browser-level publication behavior.",
+        "External readership, adoption, or market validation is not evidenced."
+      ]
+    },
+    {
+      "component": "evaluating",
+      "title": "Evaluating",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "facting",
+      "title": "Facting",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "gating",
+      "title": "Gating",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "indexing",
       "title": "Indexing",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2188,22 +4027,82 @@
       },
       "overall": 8.4,
       "strengths": [
-        "Highest current axis: product 8.5/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "interfacing",
+      "title": "Interfacing",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "locating",
       "title": "Locating",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2250,34 +4149,21 @@
       },
       "overall": 8.6,
       "strengths": [
-        "Highest current axis: qa 8.8/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "messaging",
       "title": "Messaging",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "assessment-2026-04-14",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/messaging",
-          "assessed_branch": "master",
-          "assessed_commit": "12a67d6a40e39b3f526c33c048e19402e4bbbd78",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "12a67d6a40e39b3f526c33c048e19402e4bbbd78",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        }
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2324,27 +4210,204 @@
       },
       "overall": 8.6,
       "strengths": [
-        "Clear PHP 8.4 and Symfony 8 targeting with rich runtime stack (API Platform, GraphQL, Mercure, Messenger, Redis, React Socket)",
-        "Operational discipline via boot-ledger and runtime scripts",
-        "Observability and alerting presence (OTel/tracing configs, Prometheus rules)",
-        "Quality toolchain present (PHPUnit, PHPStan, CS Fixer, Panther; Playwright harness)",
-        "API contract present (OpenAPI) and strong repo hygiene (CODEOWNERS, SECURITY, Dependabot, workflows)"
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "No git tags detected; component remains pre-RC",
-        "Antora navigation/index not present, reducing discoverability of the report in docs site",
-        "Local scan environment shows PHP 8.3 while composer targets ^8.4 (potential CI/runtime mismatch)",
-        "Proprietary license may limit external ecosystem adoption"
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "mobiling",
+      "title": "Mobiling",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "objecting",
+      "title": "Objecting",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "observabiliting",
+      "title": "Observabiliting",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "data": 8.0,
+          "api": 8.0,
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "security": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "overall": 8.0
+        },
+        "owner": {
+          "identity": 8.0,
+          "consistency": 8.0,
+          "delivery": 8.0,
+          "quality": 8.0,
+          "governance": 8.0,
+          "fit": 8.0,
+          "debt": 3.0,
+          "overall": 8.0
+        },
+        "investor": {
+          "product": 8.0,
+          "architecture": 8.0,
+          "delivery": 8.0,
+          "reliability": 8.0,
+          "governance": 8.0,
+          "clarity": 8.0,
+          "overall": 8.0
+        },
+        "operations": {
+          "runtime": 8.0,
+          "reliability": 8.0,
+          "observability": 8.0,
+          "security": 8.0,
+          "traffic": 8.0,
+          "delivery": 8.0,
+          "recovery": 8.0,
+          "overall": 8.0
+        }
+      },
+      "overall": 8.0,
+      "strengths": [
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
+      ],
+      "risks": [
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "ordering",
       "title": "Ordering",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2391,22 +4454,21 @@
       },
       "overall": 8.7,
       "strengths": [
-        "Highest current axis: ops 8.9/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "paying",
       "title": "Paying",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2453,22 +4515,21 @@
       },
       "overall": 9.0,
       "strengths": [
-        "Highest current axis: ops 9.1/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
       ]
     },
     {
       "component": "projecting",
       "title": "Projecting",
       "snapshot": {
-        "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
       },
       "profile_axes": {
         "engineering": {
@@ -2515,12 +4576,79 @@
       },
       "overall": 8.1,
       "strengths": [
-        "Highest current axis: architecture 8.2/10",
-        "Component is already represented in the current pre-RC Atlas."
+        "Canonical snapshot/history contracts are present.",
+        "This component is wired into the atlas assessment registry."
       ],
       "risks": [
-        "Snapshot was seeded from the current atlas and does not yet contain repository-scan deltas.",
-        "Structured metrics should be refreshed by the scheduled assessment workflow."
+        "Dry-run mode does not perform a live AI verdict.",
+        "Repository scan depth is limited to deterministic probes until OPENAI_API_KEY is provided.",
+        "Deterministic probes currently report fail status."
+      ]
+    },
+    {
+      "component": "retailing",
+      "title": "Retailing",
+      "snapshot": {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13"
+      },
+      "profile_axes": {
+        "engineering": {
+          "product": 8.2,
+          "architecture": 8.8,
+          "data": 8.3,
+          "api": 8.2,
+          "runtime": 7.8,
+          "reliability": 7.75,
+          "security": 7.7,
+          "delivery": 7.7,
+          "quality": 8.9,
+          "overall": 8.3
+        },
+        "owner": {
+          "identity": 8.2,
+          "consistency": 8.8,
+          "delivery": 7.7,
+          "quality": 8.9,
+          "governance": 7.7,
+          "fit": 7.9,
+          "debt": 2.15,
+          "overall": 8.3
+        },
+        "investor": {
+          "product": 8.2,
+          "architecture": 8.8,
+          "delivery": 7.7,
+          "reliability": 8.35,
+          "governance": 7.7,
+          "clarity": 7.9,
+          "overall": 8.3
+        },
+        "operations": {
+          "runtime": 7.8,
+          "reliability": 8.35,
+          "observability": 7.7,
+          "security": 7.7,
+          "traffic": 7.75,
+          "delivery": 7.7,
+          "recovery": 8.3,
+          "overall": 8.3
+        }
+      },
+      "overall": 8.3,
+      "strengths": [
+        "Symfony 8.1 and PHP 8.4 baseline is explicit and current.",
+        "Recent commits show focused RC hardening, canonical topology work, Cruding contract alignment, and executable quality-gate work.",
+        "Repository includes PHPStan, PHPUnit, PHP-CS-Fixer, schema parity checks, centralized Gating integration, and Playwright UI tests.",
+        "Component dependencies are explicitly integrated with Smartresponsor ecosystem packages through dev-master path repositories.",
+        "Persistence evolution is represented by multiple Doctrine migrations and schema validation scripts."
+      ],
+      "risks": [
+        "Git working tree is not clean because CMCP_CHANGELOG.md is modified.",
+        "Current commit has no exact Git tag, reducing evidence of formal release packaging.",
+        "No concrete observability, alerting, deployment, rollback, or production runtime controls are evidenced by the supplied facts.",
+        "Repository-specific Antora navigation and index documentation are not evidenced.",
+        "Product-market validation is only weakly evidenced by repository metadata and cannot be strongly scored from code facts alone."
       ]
     },
     {
@@ -2528,9 +4656,7 @@
       "title": "Rolling",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2590,9 +4716,7 @@
       "title": "Runtiming",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2652,9 +4776,7 @@
       "title": "Shipping",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2714,9 +4836,7 @@
       "title": "Tagging",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2776,9 +4896,7 @@
       "title": "Taxating",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2838,9 +4956,7 @@
       "title": "Vendoring",
       "snapshot": {
         "date": "2026-04-14",
-        "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed"
+        "label": "pre-rc-seed"
       },
       "profile_axes": {
         "engineering": {
@@ -2901,115 +5017,128 @@
       {
         "date": "2026-04-05",
         "label": "assessment-2026-04-05",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
         "overall": 8.5
       },
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
         "overall": 8.5
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.5
+      },
+      {
+        "date": "2026-09-15",
+        "label": "assessment-2026-09-15",
+        "overall": 8.5
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.6
+      },
+      {
+        "date": "2026-09-28",
+        "label": "assessment-2026-09-28",
+        "overall": 8.7
+      },
+      {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03",
+        "overall": 8.6
       }
     ],
     "addressing": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.5
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
+        "overall": 8.5
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.5
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.8
+      },
+      {
+        "date": "2026-09-27",
+        "label": "assessment-2026-09-27",
+        "overall": 8.5
+      },
+      {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03",
         "overall": 8.5
       }
     ],
@@ -3017,355 +5146,462 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/analysing",
-          "assessed_branch": "master",
-          "assessed_commit": "588b19e2d7004e70521f3980969cd871ab17c530",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "588b19e2d7004e70521f3980969cd871ab17c530",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.0
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.0
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.3
+      },
+      {
+        "date": "2026-09-27",
+        "label": "assessment-2026-09-27",
+        "overall": 8.3
+      },
+      {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03",
+        "overall": 7.9
+      }
+    ],
+    "anchoring": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.3
+      },
+      {
+        "date": "2026-09-27",
+        "label": "assessment-2026-09-27",
+        "overall": 8.2
+      },
+      {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03",
+        "overall": 7.9
       }
     ],
     "applicating": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.4
+      },
+      {
+        "date": "2026-09-27",
+        "label": "assessment-2026-09-27",
+        "overall": 8.6
       }
     ],
     "attaching": [
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/attaching",
-          "assessed_branch": "master",
-          "assessed_commit": "44c55dcf03ed7f71b2d3834ada44cc8432f7b208",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "44c55dcf03ed7f71b2d3834ada44cc8432f7b208",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 7.4
+      }
+    ],
+    "automating": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-28",
+        "label": "assessment-2026-09-28",
+        "overall": 6.3
+      },
+      {
+        "date": "2026-10-02",
+        "label": "assessment-2026-10-02",
+        "overall": 6.3
       }
     ],
     "billing": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-11",
         "label": "assessment-2026-04-11",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/billing",
-          "assessed_branch": "master",
-          "assessed_commit": "a885cef03a1b6813c45cedef3510371a0345dd02",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "a885cef03a1b6813c45cedef3510371a0345dd02",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.7
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.8
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 8.9
+      },
+      {
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29",
+        "overall": 8.6
+      },
+      {
+        "date": "2026-10-02",
+        "label": "assessment-2026-10-02",
+        "overall": 8.5
+      }
+    ],
+    "boundarying": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-17",
+        "label": "assessment-2026-09-17",
+        "overall": 7.8
+      },
+      {
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29",
+        "overall": 7.2
+      },
+      {
+        "date": "2026-10-03",
+        "label": "assessment-2026-10-03",
+        "overall": 7.2
+      }
+    ],
+    "canonization": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-28",
+        "label": "assessment-2026-09-28",
+        "overall": 8.2
       }
     ],
     "cataloging": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.4
+      },
+      {
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29",
+        "overall": 8.2
+      }
+    ],
+    "codexing": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-29",
+        "label": "assessment-2026-09-29",
+        "overall": 5.9
+      }
+    ],
+    "commanding": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04",
+        "overall": 6.6
+      }
+    ],
+    "complying": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      }
+    ],
+    "consuming": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04",
+        "overall": 6.2
+      }
+    ],
+    "containerizing": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
       }
     ],
     "discovering": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-07",
         "label": "assessment-2026-04-07",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/discovering",
-          "assessed_branch": "master",
-          "assessed_commit": "234fc92f5a0c075b5ec7a5f2497c14a3ff341f9d",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "234fc92f5a0c075b5ec7a5f2497c14a3ff341f9d",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 7.8
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 7.7
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 7.7
+      },
+      {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04",
+        "overall": 8.0
       }
     ],
     "documentating": [
       {
         "date": "2026-04-05",
         "label": "assessment-2026-04-05",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
         "overall": 0.0
       },
       {
         "date": "2026-04-05",
         "label": "contract-tightening",
-        "ref": "master",
-        "origin": "quality-atlas dry-run assessment",
         "overall": 8.0
       },
       {
         "date": "2026-04-05",
         "label": "manual-check",
-        "ref": "master",
-        "origin": "quality-atlas dry-run assessment",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-06-24",
+        "label": "assessment-2026-06-24",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      },
+      {
+        "date": "2026-09-14",
+        "label": "assessment-2026-09-14",
+        "overall": 8.4
+      },
+      {
+        "date": "2026-10-04",
+        "label": "assessment-2026-10-04",
+        "overall": 8.4
+      }
+    ],
+    "evaluating": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      }
+    ],
+    "facting": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      }
+    ],
+    "gating": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
         "overall": 8.0
       }
     ],
@@ -3373,120 +5609,95 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/indexing",
-          "assessed_branch": "master",
-          "assessed_commit": "d10c8289dfe63a5477e7b2c08f7831f14d2fb59c",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "d10c8289dfe63a5477e7b2c08f7831f14d2fb59c",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.4
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.4
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.4
+      }
+    ],
+    "interfacing": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
       }
     ],
     "locating": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
+        "overall": 8.6
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
         "overall": 8.6
       }
     ],
@@ -3494,158 +5705,119 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/messaging",
-          "assessed_branch": "master",
-          "assessed_commit": "daa9296b6c37da189a53dc8189e875193550691b",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "daa9296b6c37da189a53dc8189e875193550691b",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.5
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "assessment-2026-04-07",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/messaging",
-          "assessed_branch": "master",
-          "assessed_commit": "b7b63279e3233cc7ce123f6e3ed766ead01442bb",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "b7b63279e3233cc7ce123f6e3ed766ead01442bb",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-14",
         "label": "assessment-2026-04-14",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/messaging",
-          "assessed_branch": "master",
-          "assessed_commit": "12a67d6a40e39b3f526c33c048e19402e4bbbd78",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "12a67d6a40e39b3f526c33c048e19402e4bbbd78",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.6
+      }
+    ],
+    "mobiling": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      }
+    ],
+    "objecting": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
+      }
+    ],
+    "observabiliting": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.0
       }
     ],
     "ordering": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.7
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
+        "overall": 8.7
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
         "overall": 8.7
       }
     ],
@@ -3653,69 +5825,46 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/paying",
-          "assessed_branch": "master",
-          "assessed_commit": "262dc205f1237c2578ed6fb1f576d740e827d273",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "262dc205f1237c2578ed6fb1f576d740e827d273",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.9
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
+        "overall": 9.0
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
         "overall": 9.0
       }
     ],
@@ -3723,101 +5872,85 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.1
+      },
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.1
+      }
+    ],
+    "retailing": [
+      {
+        "date": "2026-09-13",
+        "label": "assessment-2026-09-13",
+        "overall": 8.3
       }
     ],
     "rolling": [
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.3
       }
     ],
@@ -3825,50 +5958,36 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       }
     ],
@@ -3876,50 +5995,36 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 9.0
       }
     ],
@@ -3927,126 +6032,56 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-06",
         "label": "assessment-2026-04-06",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/tagging",
-          "assessed_branch": "master",
-          "assessed_commit": "5ce284ea116d4737e198763106b47ccaf80d5018",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "5ce284ea116d4737e198763106b47ccaf80d5018",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "assessment-2026-04-07",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/tagging",
-          "assessed_branch": "master",
-          "assessed_commit": "b6c6a0bd2092f91f52607cfab85bae05ba326e9d",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "b6c6a0bd2092f91f52607cfab85bae05ba326e9d",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-08",
         "label": "assessment-2026-04-08",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/tagging",
-          "assessed_branch": "master",
-          "assessed_commit": "cd92d3514dbe61d9fc316876501bd0b59bc52bbd",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "cd92d3514dbe61d9fc316876501bd0b59bc52bbd",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-11",
         "label": "assessment-2026-04-11",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/tagging",
-          "assessed_branch": "master",
-          "assessed_commit": "c759d978fc3520eaa81cb70a68a129371b5df1ee",
-          "assessed_tag": null,
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "c759d978fc3520eaa81cb70a68a129371b5df1ee",
-          "current_head_tag": null,
-          "changed_files_sample": []
-        },
         "overall": 8.6
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       }
     ],
@@ -4054,50 +6089,36 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.6
       }
     ],
@@ -4105,70 +6126,491 @@
       {
         "date": "2026-04-05",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-06",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-07",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-08",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-11",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-12",
         "label": "assessment-2026-04-12",
-        "ref": "master",
-        "origin": "quality-atlas responses assessment",
-        "assessment_basis": {
-          "repository": "smartresponsor/vendoring",
-          "assessed_branch": "master",
-          "assessed_commit": "915e662bf29bb76015e5fa365f10f30b257150d5",
-          "assessed_tag": "v1.0.0-RC1",
-          "trigger_reason": "manual_override",
-          "previous_commit": null,
-          "previous_tag": null,
-          "current_head_commit": "915e662bf29bb76015e5fa365f10f30b257150d5",
-          "current_head_tag": "v1.0.0-RC1",
-          "changed_files_sample": []
-        },
         "overall": 9.0
       },
       {
         "date": "2026-04-12",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
       },
       {
         "date": "2026-04-14",
         "label": "pre-rc-seed",
-        "ref": "master",
-        "origin": "quality-atlas seed",
         "overall": 8.8
+      }
+    ]
+  },
+  "coverage": {
+    "enabled_count": 63,
+    "scored_count": 38,
+    "unassessed_count": 25,
+    "latest_run_at": "2026-10-08T09:28:43.564641+00:00",
+    "components": [
+      {
+        "component": "accessing",
+        "title": "Accessing",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-03",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "addressing",
+        "title": "Addressing",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-03",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "analysing",
+        "title": "Analysing",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-03",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "anchoring",
+        "title": "Anchoring",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-03",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "applicating",
+        "title": "Applicating",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-27",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "atlassing",
+        "title": "Atlassing",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "attaching",
+        "title": "Attaching",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-06",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "automating",
+        "title": "Automating",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-02",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "billing",
+        "title": "Billing",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-02",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "boundarying",
+        "title": "Boundarying",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-03",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "canonization",
+        "title": "Canonization",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-28",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "cataloging",
+        "title": "Cataloging",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-29",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "codexing",
+        "title": "Codexing",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-29",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "collectioning",
+        "title": "Collectioning",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "commanding",
+        "title": "Commanding",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-04",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "commercializing",
+        "title": "Commercializing",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "complying",
+        "title": "Complying",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "consuming",
+        "title": "Consuming",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-04",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "containerizing",
+        "title": "Containerizing",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "cowboy",
+        "title": "Cowboy",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "cruding",
+        "title": "Cruding",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "delivering",
+        "title": "Delivering",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "discovering",
+        "title": "Discovering",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-04",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "documentating",
+        "title": "Documentating",
+        "score_status": "last_known",
+        "evidence_date": "2026-10-04",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "evaluating",
+        "title": "Evaluating",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "external",
+        "title": "External",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "facting",
+        "title": "Facting",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "federation",
+        "title": "Federation",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "finance",
+        "title": "Finance",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "financing",
+        "title": "Financing",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "fingeprint",
+        "title": "fingeprint",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "gating",
+        "title": "Gating",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "governance",
+        "title": "Governance",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "incidend",
+        "title": "Incidend",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "indexing",
+        "title": "Indexing",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "intelligence",
+        "title": "Intelligence",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "interfacing",
+        "title": "Interfacing",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "locating",
+        "title": "Locating",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "managing",
+        "title": "Managing",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "messaging",
+        "title": "Messaging",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "mobiling",
+        "title": "Mobiling",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "notifying",
+        "title": "Notifying",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "objecting",
+        "title": "Objecting",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "observabiliting",
+        "title": "Observabiliting",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "odyssey",
+        "title": "Odyssey",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "operation",
+        "title": "Operation",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "ops",
+        "title": "ops",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "orchestration",
+        "title": "Orchestration",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "ordering",
+        "title": "Ordering",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "paying",
+        "title": "Paying",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "projecting",
+        "title": "Projecting",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "relating",
+        "title": "Relating",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "retailing",
+        "title": "Retailing",
+        "score_status": "last_known",
+        "evidence_date": "2026-09-13",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "rolling",
+        "title": "Rolling",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "runtiming",
+        "title": "Runtiming",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "sandbox",
+        "title": "Sandbox",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "search",
+        "title": "Search",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "not_reported"
+      },
+      {
+        "component": "shipping",
+        "title": "Shipping",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "tabling",
+        "title": "Tabling",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "tagging",
+        "title": "Tagging",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "taxating",
+        "title": "Taxating",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "temporaring",
+        "title": "Temporaring",
+        "score_status": "unassessed",
+        "evidence_date": null,
+        "latest_run_status": "failed"
+      },
+      {
+        "component": "vendoring",
+        "title": "Vendoring",
+        "score_status": "last_known",
+        "evidence_date": "2026-04-14",
+        "latest_run_status": "failed"
       }
     ]
   }
